@@ -1,0 +1,47 @@
+name: Update network catalog
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 4 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out catalog repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download official upstream archive
+        run: |
+          curl --fail --location --silent --show-error \
+            --retry 3 --connect-timeout 15 --max-time 180 \
+            "https://github.com/ethereum-lists/chains/archive/refs/heads/master.zip" \
+            --output "${{ runner.temp }}/chains-master.zip"
+
+      - name: Build compact catalog
+        run: |
+          python scripts/build_catalog.py \
+            --archive "${{ runner.temp }}/chains-master.zip" \
+            --output catalog/networks.json \
+            --license-output UPSTREAM-LICENSE
+
+      - name: Publish changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog/networks.json UPSTREAM-LICENSE
+          if git diff --cached --quiet; then
+            echo "Catalog is already up to date."
+          else
+            git commit -m "Update network catalog"
+            git push
+          fi
