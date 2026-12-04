@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/uptivest-networks/uptivest-network-catalog/main/schemas/source-reference.schema.json",
+  "title": "UpTiVest Source Reference",
+  "description": "A traceable reference to an external source record used to establish canonical network, asset or project data.",
+  "type": "object",
+  "additionalProperties": false,
+
+  "required": [
+    "source",
+    "sourceId",
+    "sourceFamily",
+    "sourceChainId",
+    "sourceCoinId",
+    "deprecated",
+    "matchStatus",
+    "rawDataReference",
+    "rawDataRecordKey",
+    "rawDataSha256",
+    "retrievedAt"
+  ],
+
+  "properties": {
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sourceId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sourceFamily": {
+      "type": ["string", "null"]
+    },
+    "sourceChainId": {
+      "type": ["string", "null"]
+    },
+    "sourceCoinId": {
+      "type": ["integer", "string", "null"]
+    },
+    "deprecated": {
+      "type": ["boolean", "null"]
+    },
+    "matchStatus": {
+      "type": "string",
+      "enum": [
+        "MATCHED",
+        "POSSIBLE_MATCH",
+        "UNRESOLVED"
+      ]
+    },
+    "rawDataReference": {
+      "type": ["string", "null"]
+    },
+    "rawDataRecordKey": {
+      "type": ["string", "null"]
+    },
+    "rawDataSha256": {
+      "type": ["string", "null"],
+      "pattern": "^[a-fA-F0-9]{64}$"
+    },
+    "retrievedAt": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    }
+  },
+
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "rawDataReference": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "rawDataReference"
+        ]
+      },
+      "then": {
+        "properties": {
+          "rawDataSha256": {
+            "type": "string",
+            "pattern": "^[a-fA-F0-9]{64}$"
+          },
+          "retrievedAt": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "rawDataSha256": {
+            "type": "null"
+          },
+          "retrievedAt": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ]
+}
