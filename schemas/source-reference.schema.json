@@ -6,19 +6,15 @@
   "type": "object",
   "additionalProperties": false,
 
-  "required": [
-    "source",
-    "sourceId",
-    "sourceFamily",
-    "sourceChainId",
-    "sourceCoinId",
-    "deprecated",
-    "matchStatus",
-    "rawDataReference",
-    "rawDataRecordKey",
-    "rawDataSha256",
-    "retrievedAt"
-  ],
+ "required": [
+  "source",
+  "sourceId",
+  "matchStatus",
+  "rawDataReference",
+  "rawDataRecordKey",
+  "rawDataSha256",
+  "retrievedAt"
+],
 
   "properties": {
     "source": {
