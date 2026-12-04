@@ -1,0 +1,44 @@
+name: Validate Network Catalog Schemas
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "schemas/**"
+      - "scripts/validate_schemas.py"
+      - ".github/workflows/validate-schemas.yml"
+
+  pull_request:
+    paths:
+      - "schemas/**"
+      - "scripts/validate_schemas.py"
+      - ".github/workflows/validate-schemas.yml"
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-schemas:
+    name: Validate JSON Schemas
+
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install jsonschema
+
+      - name: Validate schemas
+        run: python scripts/validate_schemas.py
