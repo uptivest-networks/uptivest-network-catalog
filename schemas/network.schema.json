@@ -1,0 +1,478 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/uptivest-networks/uptivest-network-catalog/main/schemas/network.schema.json",
+  "title": "UpTiVest Network",
+  "description": "Canonical network schema for EVM and non-EVM blockchain networks.",
+  "type": "object",
+  "additionalProperties": false,
+
+  "required": [
+    "id",
+    "name",
+    "family",
+    "protocol",
+    "environment",
+    "lifecycleStatus",
+    "identifiers",
+    "sourceReferences",
+    "connections",
+    "explorers",
+    "addressFormats",
+    "walletMetadata",
+    "relations",
+    "evidence"
+  ],
+
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "shortName": {
+      "type": ["string", "null"]
+    },
+    "projectId": {
+      "type": ["string", "null"]
+    },
+    "family": {
+      "type": "string",
+      "minLength": 1
+    },
+    "protocol": {
+      "type": "string",
+      "minLength": 1
+    },
+    "environment": {
+      "type": "string",
+      "enum": [
+        "MAINNET",
+        "TESTNET",
+        "DEVNET",
+        "LOCAL",
+        "UNKNOWN"
+      ]
+    },
+    "lifecycleStatus": {
+      "type": "string",
+      "enum": [
+        "ACTIVE",
+        "DEPRECATED",
+        "ABANDONED",
+        "SUNSET",
+        "UNKNOWN"
+      ]
+    },
+    "nativeAssetId": {
+      "type": ["string", "null"]
+    },
+    "identifiers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/networkIdentifier"
+      }
+    },
+    "sourceReferences": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/sourceReference"
+      }
+    },
+    "connections": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/networkConnection"
+      }
+    },
+    "explorers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/explorer"
+      }
+    },
+    "addressFormats": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/addressFormat"
+      }
+    },
+    "walletMetadata": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/walletMetadata"
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/networkRelation"
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      }
+    }
+  },
+
+  "$defs": {
+    "networkIdentifier": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "standard",
+        "namespace",
+        "reference",
+        "isPrimary"
+      ],
+      "properties": {
+        "standard": {
+          "type": "string",
+          "minLength": 1
+        },
+        "namespace": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "isPrimary": {
+          "type": "boolean"
+        }
+      }
+    },
+
+    "sourceReference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "sourceId",
+        "matchStatus",
+        "rawDataReference",
+        "rawDataRecordKey",
+        "rawDataSha256",
+        "retrievedAt"
+      ],
+      "properties": {
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceFamily": {
+          "type": ["string", "null"]
+        },
+        "sourceChainId": {
+          "type": ["string", "null"]
+        },
+        "sourceCoinId": {
+          "type": ["integer", "string", "null"]
+        },
+        "deprecated": {
+          "type": ["boolean", "null"]
+        },
+        "matchStatus": {
+          "type": "string",
+          "enum": [
+            "MATCHED",
+            "POSSIBLE_MATCH",
+            "UNRESOLVED"
+          ]
+        },
+        "rawDataReference": {
+          "type": ["string", "null"]
+        },
+        "rawDataRecordKey": {
+          "type": ["string", "null"]
+        },
+        "rawDataSha256": {
+          "type": ["string", "null"],
+          "pattern": "^[a-fA-F0-9]{64}$"
+        },
+        "retrievedAt": {
+          "type": ["string", "null"],
+          "format": "date-time"
+        }
+      },
+
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "rawDataReference": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "rawDataReference"
+            ]
+          },
+          "then": {
+            "properties": {
+              "rawDataSha256": {
+                "type": "string",
+                "pattern": "^[a-fA-F0-9]{64}$"
+              },
+              "retrievedAt": {
+                "type": "string",
+                "format": "date-time"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "rawDataSha256": {
+                "type": "null"
+              },
+              "retrievedAt": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+
+    "networkConnection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+  "type",
+  "url",
+  "source",
+  "validationStatus"
+],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "RPC",
+            "REST",
+            "GRPC",
+            "WEBSOCKET",
+            "INDEXER",
+            "OTHER"
+          ]
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "environment": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "MAINNET",
+            "TESTNET",
+            "DEVNET",
+            "LOCAL",
+            "UNKNOWN",
+            null
+          ]
+        },
+        "source": {
+          "type": "string"
+        },
+        "validationStatus": {
+          "type": "string",
+          "enum": [
+            "VERIFIED",
+            "UNVERIFIED",
+            "UNAVAILABLE",
+            "INVALID"
+          ]
+        }
+      }
+    },
+
+    "explorer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "source",
+        "validationStatus"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "accountPath": {
+          "type": ["string", "null"]
+        },
+        "transactionPath": {
+          "type": ["string", "null"]
+        },
+        "source": {
+          "type": "string"
+        },
+        "validationStatus": {
+          "type": "string",
+          "enum": [
+            "VERIFIED",
+            "UNVERIFIED",
+            "UNAVAILABLE",
+            "INVALID"
+          ]
+        }
+      }
+    },
+
+    "addressFormat": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "value",
+        "source"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "HRP",
+            "SS58_PREFIX",
+            "P2PKH_PREFIX",
+            "P2SH_PREFIX",
+            "ADDRESS_HASHER",
+            "BASE58_HASHER",
+            "PUBLIC_KEY_HASHER",
+            "STATIC_PREFIX",
+            "OTHER"
+          ]
+        },
+        "value": {
+          "type": ["string", "integer"]
+        },
+        "source": {
+          "type": "string"
+        }
+      }
+    },
+
+    "walletMetadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "curve",
+        "publicKeyType",
+        "derivations"
+      ],
+      "properties": {
+        "source": {
+          "type": "string"
+        },
+        "curve": {
+          "type": ["string", "null"]
+        },
+        "publicKeyType": {
+          "type": ["string", "null"]
+        },
+        "coinType": {
+          "type": ["integer", "null"]
+        },
+        "derivations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "required": [
+              "path"
+            ],
+            "properties": {
+              "name": {
+                "type": ["string", "null"]
+              },
+              "path": {
+                "type": "string"
+              },
+              "description": {
+                "type": ["string", "null"]
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "networkRelation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "targetNetworkId",
+        "relationType",
+        "source",
+        "confidence"
+      ],
+      "properties": {
+        "targetNetworkId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relationType": {
+          "type": "string",
+          "enum": [
+            "TESTNET_OF",
+            "DEVNET_OF",
+            "SAME_ECOSYSTEM",
+            "FORK_OF",
+            "RELATED_TO"
+          ]
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "confidence": {
+          "type": "string",
+          "enum": [
+            "VERIFIED",
+            "SUPPORTED",
+            "UNVERIFIED"
+          ]
+        }
+      }
+    },
+
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "field",
+        "value"
+      ],
+      "properties": {
+        "source": {
+          "type": "string"
+        },
+        "field": {
+          "type": "string"
+        },
+        "value": {},
+        "retrievedAt": {
+          "type": ["string", "null"],
+          "format": "date-time"
+        },
+        "referenceUrl": {
+          "type": ["string", "null"],
+          "format": "uri"
+        }
+      }
+    }
+  }
+}
