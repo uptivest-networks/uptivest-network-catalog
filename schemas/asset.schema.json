@@ -1,0 +1,329 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/uptivest-networks/uptivest-network-catalog/main/schemas/asset.schema.json",
+  "title": "UpTiVest Asset",
+  "description": "Canonical asset identity and its deployments across EVM and non-EVM networks.",
+  "type": "object",
+  "additionalProperties": false,
+
+  "required": [
+    "id",
+    "name",
+    "symbol",
+    "assetType",
+    "sourceReferences",
+    "deployments",
+    "relations",
+    "evidence"
+  ],
+
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "symbol": {
+      "type": "string",
+      "minLength": 1
+    },
+    "shortName": {
+      "type": ["string", "null"]
+    },
+    "assetType": {
+      "type": "string",
+      "enum": [
+        "NATIVE",
+        "FUNGIBLE_TOKEN",
+        "NFT",
+        "OTHER"
+      ]
+    },
+    "projectId": {
+      "type": ["string", "null"]
+    },
+    "sourceReferences": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/sourceReference"
+      }
+    },
+    "deployments": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/assetDeployment"
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/assetRelation"
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      }
+    }
+  },
+
+  "$defs": {
+    "sourceReference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "sourceId",
+        "matchStatus",
+        "rawDataReference",
+        "rawDataRecordKey",
+        "rawDataSha256",
+        "retrievedAt"
+      ],
+      "properties": {
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "matchStatus": {
+          "type": "string",
+          "enum": [
+            "MATCHED",
+            "POSSIBLE_MATCH",
+            "UNRESOLVED"
+          ]
+        },
+        "rawDataReference": {
+          "type": ["string", "null"]
+        },
+        "rawDataRecordKey": {
+          "type": ["string", "null"]
+        },
+        "rawDataSha256": {
+          "type": ["string", "null"],
+          "pattern": "^[a-fA-F0-9]{64}$"
+        },
+        "retrievedAt": {
+          "type": ["string", "null"],
+          "format": "date-time"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "rawDataReference": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "rawDataReference"
+            ]
+          },
+          "then": {
+            "properties": {
+              "rawDataSha256": {
+                "type": "string",
+                "pattern": "^[a-fA-F0-9]{64}$"
+              },
+              "retrievedAt": {
+                "type": "string",
+                "format": "date-time"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "rawDataSha256": {
+                "type": "null"
+              },
+              "retrievedAt": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+
+    "assetDeployment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "networkId",
+        "deploymentType",
+        "standard",
+        "identifier",
+        "decimals",
+        "environment",
+        "validationStatus",
+        "source"
+      ],
+      "properties": {
+        "networkId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "deploymentType": {
+          "type": "string",
+          "enum": [
+            "NATIVE",
+            "TOKEN"
+          ]
+        },
+        "standard": {
+          "type": ["string", "null"]
+        },
+        "identifier": {
+          "type": ["string", "null"]
+        },
+        "decimals": {
+          "type": ["integer", "null"],
+          "minimum": 0,
+          "maximum": 255
+        },
+        "environment": {
+          "type": "string",
+          "enum": [
+            "MAINNET",
+            "TESTNET",
+            "DEVNET",
+            "LOCAL",
+            "UNKNOWN"
+          ]
+        },
+        "validationStatus": {
+          "type": "string",
+          "enum": [
+            "VERIFIED",
+            "UNVERIFIED",
+            "UNAVAILABLE",
+            "INVALID"
+          ]
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "deploymentType": {
+                "const": "NATIVE"
+              }
+            },
+            "required": [
+              "deploymentType"
+            ]
+          },
+          "then": {
+            "properties": {
+              "identifier": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "deploymentType": {
+                "const": "TOKEN"
+              }
+            },
+            "required": [
+              "deploymentType"
+            ]
+          },
+          "then": {
+            "properties": {
+              "identifier": {
+                "type": "string",
+                "minLength": 1
+              },
+              "standard": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+
+    "assetRelation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "targetAssetId",
+        "relationType",
+        "source",
+        "confidence"
+      ],
+      "properties": {
+        "targetAssetId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relationType": {
+          "type": "string",
+          "enum": [
+            "WRAPPED_VERSION_OF",
+            "BRIDGED_VERSION_OF",
+            "MIGRATED_TO",
+            "RELATED_TO"
+          ]
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "confidence": {
+          "type": "string",
+          "enum": [
+            "VERIFIED",
+            "SUPPORTED",
+            "UNVERIFIED"
+          ]
+        }
+      }
+    },
+
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "field",
+        "value"
+      ],
+      "properties": {
+        "source": {
+          "type": "string"
+        },
+        "field": {
+          "type": "string"
+        },
+        "value": {},
+        "retrievedAt": {
+          "type": ["string", "null"],
+          "format": "date-time"
+        },
+        "referenceUrl": {
+          "type": ["string", "null"],
+          "format": "uri"
+        }
+      }
+    }
+  }
+}
