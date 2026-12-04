@@ -1,0 +1,238 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/uptivest-networks/uptivest-network-catalog/main/schemas/project.schema.json",
+  "title": "UpTiVest Project",
+  "description": "Canonical project schema for blockchain ecosystems, protocols, applications and infrastructure.",
+  "type": "object",
+  "additionalProperties": false,
+
+  "required": [
+    "id",
+    "name",
+    "category",
+    "sourceReferences",
+    "relations",
+    "evidence"
+  ],
+
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "shortName": {
+      "type": ["string", "null"]
+    },
+    "description": {
+      "type": ["string", "null"]
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "BLOCKCHAIN",
+        "PROTOCOL",
+        "DEFI",
+        "DEX",
+        "LENDING",
+        "BRIDGE",
+        "WALLET",
+        "INFRASTRUCTURE",
+        "ORACLE",
+        "NFT",
+        "GAMING",
+        "PAYMENTS",
+        "EXPLORER",
+        "OTHER"
+      ]
+    },
+    "website": {
+      "type": ["string", "null"],
+      "format": "uri"
+    },
+    "sourceReferences": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/sourceReference"
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/projectRelation"
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      }
+    }
+  },
+
+  "$defs": {
+    "sourceReference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "sourceId",
+        "matchStatus",
+        "rawDataReference",
+        "rawDataRecordKey",
+        "rawDataSha256",
+        "retrievedAt"
+      ],
+      "properties": {
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "matchStatus": {
+          "type": "string",
+          "enum": [
+            "MATCHED",
+            "POSSIBLE_MATCH",
+            "UNRESOLVED"
+          ]
+        },
+        "rawDataReference": {
+          "type": ["string", "null"]
+        },
+        "rawDataRecordKey": {
+          "type": ["string", "null"]
+        },
+        "rawDataSha256": {
+          "type": ["string", "null"],
+          "pattern": "^[a-fA-F0-9]{64}$"
+        },
+        "retrievedAt": {
+          "type": ["string", "null"],
+          "format": "date-time"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "rawDataReference": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "rawDataReference"
+            ]
+          },
+          "then": {
+            "properties": {
+              "rawDataSha256": {
+                "type": "string",
+                "pattern": "^[a-fA-F0-9]{64}$"
+              },
+              "retrievedAt": {
+                "type": "string",
+                "format": "date-time"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "rawDataSha256": {
+                "type": "null"
+              },
+              "retrievedAt": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+
+    "projectRelation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "targetType",
+        "targetId",
+        "relationType",
+        "source",
+        "confidence"
+      ],
+      "properties": {
+        "targetType": {
+          "type": "string",
+          "enum": [
+            "PROJECT",
+            "NETWORK",
+            "ASSET"
+          ]
+        },
+        "targetId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relationType": {
+          "type": "string",
+          "enum": [
+            "OPERATES",
+            "DEVELOPS",
+            "MAINTAINS",
+            "ISSUES",
+            "GOVERNS",
+            "USES",
+            "INTEGRATES_WITH",
+            "PART_OF",
+            "RELATED_TO"
+          ]
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "confidence": {
+          "type": "string",
+          "enum": [
+            "VERIFIED",
+            "SUPPORTED",
+            "UNVERIFIED"
+          ]
+        }
+      }
+    },
+
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "field",
+        "value"
+      ],
+      "properties": {
+        "source": {
+          "type": "string"
+        },
+        "field": {
+          "type": "string"
+        },
+        "value": {},
+        "retrievedAt": {
+          "type": ["string", "null"],
+          "format": "date-time"
+        },
+        "referenceUrl": {
+          "type": ["string", "null"],
+          "format": "uri"
+        }
+      }
+    }
+  }
+}
