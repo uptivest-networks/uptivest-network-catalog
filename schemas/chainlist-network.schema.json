@@ -1,0 +1,161 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/uptivest-networks/uptivest-network-catalog/main/schemas/chainlist-network.schema.json",
+  "title": "Chainlist Network Schema",
+  "description": "Schema for validating raw network records from the Chainlist source.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "name",
+      "chain",
+      "rpc",
+      "faucets",
+      "nativeCurrency",
+      "infoURL",
+      "shortName",
+      "chainId",
+      "networkId"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "title": {
+        "type": "string"
+      },
+      "chain": {
+        "type": "string"
+      },
+      "icon": {
+        "type": "string"
+      },
+      "rpc": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "faucets": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "nativeCurrency": {
+        "type": "object",
+        "required": [
+          "name",
+          "symbol",
+          "decimals"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "symbol": {
+            "type": "string"
+          },
+          "decimals": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "additionalProperties": false
+      },
+      "infoURL": {
+        "type": "string"
+      },
+      "shortName": {
+        "type": "string"
+      },
+      "chainId": {
+        "type": "integer"
+      },
+      "networkId": {
+        "type": "integer"
+      },
+      "slip44": {
+        "type": "integer"
+      },
+      "features": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["name"],
+          "properties": {
+            "name": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "explorers": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "name",
+            "url",
+            "standard"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string"
+            },
+            "icon": {
+              "type": "string"
+            },
+            "standard": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "parent": {
+        "type": "object",
+        "required": [
+          "type",
+          "chain"
+        ],
+        "properties": {
+          "type": {
+            "type": "string"
+          },
+          "chain": {
+            "type": "string"
+          },
+          "bridges": {
+            "type": "array"
+          }
+        },
+        "additionalProperties": true
+      },
+      "ens": {
+        "type": "object",
+        "required": ["registry"],
+        "properties": {
+          "registry": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      },
+      "status": {
+        "type": "string"
+      },
+      "redFlags": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "additionalProperties": true
+  }
+}
