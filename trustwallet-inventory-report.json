@@ -1,0 +1,558 @@
+{
+  "generatedAt": "2026-12-04T09:14:19.143824+00:00",
+  "sources": {
+    "registry": "https://raw.githubusercontent.com/trustwallet/wallet-core/master/registry.json",
+    "assetsRepository": "https://github.com/trustwallet/assets",
+    "chainlistPattern": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/<directory>/chainlist.json"
+  },
+  "counts": {
+    "registryEntries": 168,
+    "registryFamilies": 57,
+    "blockchainDirectories": 189,
+    "chainlistDirectories": 2,
+    "directoryCheckErrors": 4
+  },
+  "registryFamilies": [
+    "Aeternity",
+    "Aion",
+    "Algorand",
+    "Aptos",
+    "Binance",
+    "Bitcoin",
+    "BitcoinCash",
+    "BitcoinDiamond",
+    "Cardano",
+    "Cosmos",
+    "Decred",
+    "EOS",
+    "Ethereum",
+    "Everscale",
+    "Filecoin",
+    "FIO",
+    "Greenfield",
+    "Groestlcoin",
+    "Harmony",
+    "Hedera",
+    "Icon",
+    "InternetComputer",
+    "IOST",
+    "IoTeX",
+    "Komodo",
+    "Kusama",
+    "MultiversX",
+    "Nano",
+    "NativeEvmos",
+    "NativeInjective",
+    "NEAR",
+    "Nebulas",
+    "NEO",
+    "Nervos",
+    "Nimiq",
+    "NULS",
+    "OasisNetwork",
+    "Ontology",
+    "Pactus",
+    "Polkadot",
+    "Polymesh",
+    "Ripple",
+    "Ronin",
+    "Solana",
+    "Stellar",
+    "Sui",
+    "Tezos",
+    "TheOpenNetwork",
+    "Theta",
+    "Thorchain",
+    "Tron",
+    "Vechain",
+    "Verge",
+    "Waves",
+    "Zcash",
+    "Zen",
+    "Zilliqa"
+  ],
+  "blockchainDirectories": [
+    "acala",
+    "acalaevm",
+    "aeternity",
+    "agoric",
+    "aion",
+    "akash",
+    "algorand",
+    "aptos",
+    "arbitrum",
+    "arbitrumgoerli",
+    "arc",
+    "ark",
+    "aryacoin",
+    "aurora",
+    "avalanchec",
+    "avalanchecfuji",
+    "avalanchex",
+    "axelar",
+    "band",
+    "base",
+    "binance",
+    "bitcoin",
+    "bitcoincash",
+    "bitcoingold",
+    "blast",
+    "bluzelle",
+    "bnbt",
+    "boba",
+    "bouncebit",
+    "btcdiamond",
+    "callisto",
+    "cardano",
+    "celo",
+    "cfxevm",
+    "classic",
+    "comdex",
+    "coreum",
+    "cosmos",
+    "crescent",
+    "cronos",
+    "cryptoorg",
+    "dash",
+    "decred",
+    "digibyte",
+    "doge",
+    "ecash",
+    "ellaism",
+    "elrond",
+    "energyweb",
+    "eos",
+    "ether-1",
+    "ethereum",
+    "ethereumpow",
+    "everscale",
+    "evmos",
+    "fantom",
+    "fetch",
+    "filecoin",
+    "fio",
+    "firo",
+    "fusion",
+    "gbnb",
+    "gochain",
+    "goerlitestnet",
+    "greenfield",
+    "groestlcoin",
+    "harmony",
+    "heco",
+    "hedera",
+    "hoo",
+    "hypeevm",
+    "hyperevm",
+    "icon",
+    "internet_computer",
+    "iost",
+    "iotex",
+    "iotexevm",
+    "iris",
+    "juno",
+    "kava",
+    "kavaevm",
+    "kcc",
+    "kin",
+    "klaytn",
+    "komodo",
+    "kujira",
+    "kusama",
+    "linea",
+    "litecoin",
+    "loom",
+    "manta",
+    "mantle",
+    "mars",
+    "megaeth",
+    "merlin",
+    "meter",
+    "metis",
+    "monad",
+    "moonbasealpha",
+    "moonbeam",
+    "moonriver",
+    "nano",
+    "nativecanto",
+    "nativeevmos",
+    "nativeinjective",
+    "near",
+    "neblio",
+    "nebulas",
+    "neo",
+    "neon",
+    "nervos",
+    "neutron",
+    "neutrontestnet",
+    "nimiq",
+    "noble",
+    "nuls",
+    "oasis",
+    "okc",
+    "okx",
+    "okxchain",
+    "ontology",
+    "opbnb",
+    "optimism",
+    "optimismgoerli",
+    "osmosis",
+    "pactus",
+    "persistence",
+    "pivx",
+    "plasma",
+    "platon",
+    "poa",
+    "polkadot",
+    "polygon",
+    "polygonmumbai",
+    "polygonzkevm",
+    "qtum",
+    "quasar",
+    "ravencoin",
+    "ripple",
+    "robinhoodchain",
+    "ronin",
+    "rootstock",
+    "scroll",
+    "secret",
+    "sei",
+    "seievm",
+    "sepolia",
+    "smartbch",
+    "smartchain",
+    "solana",
+    "sommelier",
+    "sonic",
+    "stargaze",
+    "steem",
+    "stellar",
+    "stratis",
+    "stride",
+    "sui",
+    "syscoin",
+    "teritori",
+    "terra",
+    "terrav2",
+    "tezos",
+    "tftm",
+    "theta",
+    "thorchain",
+    "thundertoken",
+    "tia",
+    "tomochain",
+    "ton",
+    "tron",
+    "umee",
+    "vechain",
+    "verge",
+    "viacoin",
+    "wanchain",
+    "waves",
+    "wemix",
+    "xdai",
+    "xdc",
+    "xrplevm",
+    "zcash",
+    "zelcash",
+    "zen",
+    "zetachain",
+    "zetaevm",
+    "zilliqa",
+    "zklink",
+    "zksync"
+  ],
+  "chainlistDirectories": [
+    "cosmos",
+    "ethereum"
+  ],
+  "directNameMatchCandidates": [
+    {
+      "registryFamily": "Aeternity",
+      "directory": "aeternity",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Aion",
+      "directory": "aion",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Algorand",
+      "directory": "algorand",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Aptos",
+      "directory": "aptos",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Binance",
+      "directory": "binance",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Bitcoin",
+      "directory": "bitcoin",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "BitcoinCash",
+      "directory": "bitcoincash",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Cardano",
+      "directory": "cardano",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Cosmos",
+      "directory": "cosmos",
+      "hasChainlist": true
+    },
+    {
+      "registryFamily": "Decred",
+      "directory": "decred",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "EOS",
+      "directory": "eos",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Ethereum",
+      "directory": "ethereum",
+      "hasChainlist": true
+    },
+    {
+      "registryFamily": "Everscale",
+      "directory": "everscale",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Filecoin",
+      "directory": "filecoin",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "FIO",
+      "directory": "fio",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Greenfield",
+      "directory": "greenfield",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Groestlcoin",
+      "directory": "groestlcoin",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Harmony",
+      "directory": "harmony",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Hedera",
+      "directory": "hedera",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Icon",
+      "directory": "icon",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "InternetComputer",
+      "directory": "internet_computer",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "IOST",
+      "directory": "iost",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "IoTeX",
+      "directory": "iotex",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Komodo",
+      "directory": "komodo",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Kusama",
+      "directory": "kusama",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Nano",
+      "directory": "nano",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "NativeEvmos",
+      "directory": "nativeevmos",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "NativeInjective",
+      "directory": "nativeinjective",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "NEAR",
+      "directory": "near",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Nebulas",
+      "directory": "nebulas",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "NEO",
+      "directory": "neo",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Nervos",
+      "directory": "nervos",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Nimiq",
+      "directory": "nimiq",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "NULS",
+      "directory": "nuls",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Ontology",
+      "directory": "ontology",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Pactus",
+      "directory": "pactus",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Polkadot",
+      "directory": "polkadot",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Ripple",
+      "directory": "ripple",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Ronin",
+      "directory": "ronin",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Solana",
+      "directory": "solana",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Stellar",
+      "directory": "stellar",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Sui",
+      "directory": "sui",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Tezos",
+      "directory": "tezos",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Theta",
+      "directory": "theta",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Thorchain",
+      "directory": "thorchain",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Tron",
+      "directory": "tron",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Vechain",
+      "directory": "vechain",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Verge",
+      "directory": "verge",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Waves",
+      "directory": "waves",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Zcash",
+      "directory": "zcash",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Zen",
+      "directory": "zen",
+      "hasChainlist": false
+    },
+    {
+      "registryFamily": "Zilliqa",
+      "directory": "zilliqa",
+      "hasChainlist": false
+    }
+  ],
+  "unmatchedRegistryFamilies": [
+    "BitcoinDiamond",
+    "MultiversX",
+    "OasisNetwork",
+    "Polymesh",
+    "TheOpenNetwork"
+  ],
+  "chainlistDirectoriesWithoutDirectFamilyMatch": [],
+  "directoryCheckErrors": [
+    {
+      "directory": "rootstock",
+      "error": "[WinError 10054] An existing connection was forcibly closed by the remote host"
+    },
+    {
+      "directory": "scroll",
+      "error": "Could not fetch https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/scroll/chainlist.json: <urlopen error [Errno 11002] getaddrinfo failed>"
+    },
+    {
+      "directory": "secret",
+      "error": "Could not fetch https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/secret/chainlist.json: <urlopen error [Errno 11002] getaddrinfo failed>"
+    },
+    {
+      "directory": "sei",
+      "error": "Could not fetch https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/sei/chainlist.json: <urlopen error [Errno 11002] getaddrinfo failed>"
+    }
+  ],
+  "note": "Name matches are candidates only. Similar names do not prove that a registry family and an assets directory represent the same blockchain. Review aliases and non-EVM families manually."
+}
