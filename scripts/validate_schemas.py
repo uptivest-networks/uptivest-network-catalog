@@ -15,6 +15,7 @@ SCHEMA_FILES = [
     "asset.schema.json",
     "project.schema.json",
     "source-reference.schema.json",
+    "chainlist-network.schema.json",
 ]
 
 
