@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uptivest.net/schemas/trustwallet-assets-info.schema.json",
+  "title": "Trust Wallet Assets Blockchain Info",
+  "description": "Schema for raw blockchain info.json records from Trust Wallet Assets.",
+  "type": "object",
+  "required": [
+    "decimals",
+    "description",
+    "explorer",
+    "name",
+    "status",
+    "symbol",
+    "type",
+    "website"
+  ],
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "symbol": {
+      "type": "string"
+    },
+    "decimals": {
+      "type": "integer"
+    },
+    "description": {
+      "type": "string"
+    },
+    "website": {
+      "type": "string"
+    },
+    "explorer": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string"
+    },
+    "coin_type": {
+      "type": "integer"
+    },
+    "denom": {
+      "type": "string"
+    },
+    "fee_rate": {
+      "type": "string"
+    },
+    "hrp": {
+      "type": "string"
+    },
+    "lcd_url": {
+      "type": "string"
+    },
+    "links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "url"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "research": {
+      "type": "string"
+    },
+    "rpc_url": {
+      "type": "string"
+    },
+    "short_description": {
+      "type": "string"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}
