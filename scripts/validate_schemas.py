@@ -181,6 +181,7 @@ def validate_catalog_data(schemas, registry):
         )
 
     return errors
+
 def validate_references(schemas, registry):
     errors = []
 
@@ -215,8 +216,6 @@ def validate_references(schemas, registry):
                 )
 
     return errors
-
-
 def main():
     print("Starting UpTiVest schema validation...\n")
 
@@ -238,14 +237,14 @@ def main():
 
     errors.extend(registry_errors)
 
-   if not registry_errors:
-    errors.extend(
-        validate_references(schemas, registry)
-    )
+    if not registry_errors:
+        errors.extend(
+            validate_references(schemas, registry)
+        )
 
-    errors.extend(
-        validate_catalog_data(schemas, registry)
-    )
+        errors.extend(
+            validate_catalog_data(schemas, registry)
+        )
 
     print()
 
@@ -259,7 +258,6 @@ def main():
 
     print("All schemas passed validation.")
     sys.exit(0)
-
-
+    
 if __name__ == "__main__":
     main()
