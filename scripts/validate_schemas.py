@@ -124,7 +124,63 @@ def collect_references(value, base_uri, references):
                 references
             )
 
+def validate_catalog_data(schemas, registry):
+    errors = []
 
+    catalog_path = ROOT_DIR / "catalog" / "networks.json"
+
+    if not catalog_path.exists():
+        return [
+            f"Missing catalog file: {catalog_path}"
+        ]
+
+    try:
+        catalog_data = load_json(catalog_path)
+
+    except json.JSONDecodeError as error:
+        return [
+            f"Invalid JSON in catalog/networks.json: "
+            f"line {error.lineno}, column {error.colno}"
+        ]
+
+    schema = schemas.get("chainlist-network.schema.json")
+
+    if schema is None:
+        return [
+            "Missing chainlist-network.schema.json"
+        ]
+
+    try:
+        validator = Draft202012Validator(
+            schema,
+            registry=registry
+        )
+
+        for error in validator.iter_errors(catalog_data):
+            location = ".".join(
+                str(part) for part in error.absolute_path
+            )
+
+            if not location:
+                location = "<root>"
+
+            errors.append(
+                f"Catalog validation error at {location}: "
+                f"{error.message}"
+            )
+
+    except Exception as error:
+        errors.append(
+            f"Catalog validation failed unexpectedly: {error}"
+        )
+
+    if not errors:
+        print(
+            f"[OK] Catalog data validated: "
+            f"{len(catalog_data)} network records"
+        )
+
+    return errors
 def validate_references(schemas, registry):
     errors = []
 
@@ -182,10 +238,14 @@ def main():
 
     errors.extend(registry_errors)
 
-    if not registry_errors:
-        errors.extend(
-            validate_references(schemas, registry)
-        )
+   if not registry_errors:
+    errors.extend(
+        validate_references(schemas, registry)
+    )
+
+    errors.extend(
+        validate_catalog_data(schemas, registry)
+    )
 
     print()
 
