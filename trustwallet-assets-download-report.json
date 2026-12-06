@@ -1,0 +1,1523 @@
+{
+  "source": "Trust Wallet Assets",
+  "repository": "https://github.com/trustwallet/assets",
+  "branch": "master",
+  "file_pattern": "blockchains/<blockchain>/info/info.json",
+  "total": 189,
+  "successful": 189,
+  "failed": 0,
+  "results": [
+    {
+      "blockchain": "acala",
+      "path": "sources/trust-wallet/assets/blockchains/acala/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/acala/info/info.json",
+      "sha256": "3a57ffbcf0cd93fd9126ee811fde2d6fcd796f5d9ddfdd63e42902e2dd3aa24a",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "acalaevm",
+      "path": "sources/trust-wallet/assets/blockchains/acalaevm/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/acalaevm/info/info.json",
+      "sha256": "35a7c7173b2a41e367123f2524baef173098c54723695dd6f60c15cbfa0c5e08",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "aeternity",
+      "path": "sources/trust-wallet/assets/blockchains/aeternity/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/aeternity/info/info.json",
+      "sha256": "1aab315b4a6637059729efbf4af71d1d69c5ec97239be165a05decc4dd031dbb",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "agoric",
+      "path": "sources/trust-wallet/assets/blockchains/agoric/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/agoric/info/info.json",
+      "sha256": "868db96159a6c34b0eef5b04838349f6feefab7b03a36a80d5c2d14fe110eab4",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "aion",
+      "path": "sources/trust-wallet/assets/blockchains/aion/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/aion/info/info.json",
+      "sha256": "f50800b01731db74ddc5c927262cf4b2c99c4b3b14e83e533c0745c57cd1aab3",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "akash",
+      "path": "sources/trust-wallet/assets/blockchains/akash/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/akash/info/info.json",
+      "sha256": "4309e27e133a015d68026a8c85967363ed05cfbde95425093dd8d05c4fc6538f",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "algorand",
+      "path": "sources/trust-wallet/assets/blockchains/algorand/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/algorand/info/info.json",
+      "sha256": "cf64bb26fb93b1ef3a92d7f33b31f05cd9e8d0c3e86276dd5305d631592f3e38",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "aptos",
+      "path": "sources/trust-wallet/assets/blockchains/aptos/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/aptos/info/info.json",
+      "sha256": "dcaa918290b4e1ae05a07112a98a310374a5b22b390224a6d8dc484eb0c68265",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "arbitrum",
+      "path": "sources/trust-wallet/assets/blockchains/arbitrum/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/arbitrum/info/info.json",
+      "sha256": "b36691383b87cd265a58a3eae6fa8fc8f3719c8f5c80fc35670f3c78719fe386",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "arbitrumgoerli",
+      "path": "sources/trust-wallet/assets/blockchains/arbitrumgoerli/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/arbitrumgoerli/info/info.json",
+      "sha256": "1fc1d99c2acaed011d5adb8cce4ad730f566681e99a7abc4856cfb07d536d717",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "arc",
+      "path": "sources/trust-wallet/assets/blockchains/arc/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/arc/info/info.json",
+      "sha256": "458f61b8c325962c39197000bcc83dc0920efb5ed26b5f68f73448d5d2a9f2dc",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "ark",
+      "path": "sources/trust-wallet/assets/blockchains/ark/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ark/info/info.json",
+      "sha256": "1816597b104e53ea7e0816eabf4a9fa8b1941fa95dcd9f35bc1a46283600acbe",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "aryacoin",
+      "path": "sources/trust-wallet/assets/blockchains/aryacoin/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/aryacoin/info/info.json",
+      "sha256": "f4c154c50bd67c6bf7dee0a6af18de49502cb4100e5014730e31c468b3a3e531",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "aurora",
+      "path": "sources/trust-wallet/assets/blockchains/aurora/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/aurora/info/info.json",
+      "sha256": "0bcf1fcaa0e4d225fa389f7166c7b6d2231eebe09dbcd88b3e77fd8616dda9e0",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "avalanchec",
+      "path": "sources/trust-wallet/assets/blockchains/avalanchec/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/avalanchec/info/info.json",
+      "sha256": "924a8b6f0ab2def63a839861d36fa1be44b58efbb01b6229b3a7c232228c6907",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "avalanchecfuji",
+      "path": "sources/trust-wallet/assets/blockchains/avalanchecfuji/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/avalanchecfuji/info/info.json",
+      "sha256": "54e771791768370ace2c4c0cd30499247992209e4cfb61cf94aef5d8390f973b",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "avalanchex",
+      "path": "sources/trust-wallet/assets/blockchains/avalanchex/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/avalanchex/info/info.json",
+      "sha256": "74c140bb17c3fead4acd5950c3ba3f10e7f4ce1ee4b60d18523ae1d1a7b8fcf6",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "axelar",
+      "path": "sources/trust-wallet/assets/blockchains/axelar/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/axelar/info/info.json",
+      "sha256": "35be046dcc3335243053e1c2d34c1f09b5e5439f99a24764156f00824a4fc752",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "band",
+      "path": "sources/trust-wallet/assets/blockchains/band/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/band/info/info.json",
+      "sha256": "2c83979ca43a103be8f1d006961c643bdd47e1d84b330a10c7e7d38d06e4fe63",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "base",
+      "path": "sources/trust-wallet/assets/blockchains/base/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/base/info/info.json",
+      "sha256": "a197d8ac29d06d8a50f717312eecf4b62aa6e60465836d79c89106c081d9ab40",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "binance",
+      "path": "sources/trust-wallet/assets/blockchains/binance/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/binance/info/info.json",
+      "sha256": "c896562a8d5ea6fee3eaa3c201cf4b021cdade630c6d873c40e518a3a9772163",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "bitcoin",
+      "path": "sources/trust-wallet/assets/blockchains/bitcoin/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/bitcoin/info/info.json",
+      "sha256": "b6b7ed816c66e2c1744dad7d32e0b1f6014e5dc0f036024c25772998463c1456",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "bitcoincash",
+      "path": "sources/trust-wallet/assets/blockchains/bitcoincash/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/bitcoincash/info/info.json",
+      "sha256": "eaa134036d32a7c8997705bbae538e9c31f7d1e54e8583bae4b52b8870c41f64",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "bitcoingold",
+      "path": "sources/trust-wallet/assets/blockchains/bitcoingold/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/bitcoingold/info/info.json",
+      "sha256": "68542e171693b342c34c60a7fa1916d895e7398c868c4868948bfa8b9b94b170",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "blast",
+      "path": "sources/trust-wallet/assets/blockchains/blast/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/blast/info/info.json",
+      "sha256": "f2e684922c5a16407fbef2b86ba244f2239324be9e69ea2f1e6565e3452683af",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "bluzelle",
+      "path": "sources/trust-wallet/assets/blockchains/bluzelle/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/bluzelle/info/info.json",
+      "sha256": "acdba7de4bef33cf603362de7e002554753823a52a70843833718eefabeb0d18",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "bnbt",
+      "path": "sources/trust-wallet/assets/blockchains/bnbt/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/bnbt/info/info.json",
+      "sha256": "c6cc185b93e2acc8fad2953ea52af4fb3fe08febeff78c40b4ea2c128c4fad81",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "boba",
+      "path": "sources/trust-wallet/assets/blockchains/boba/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/boba/info/info.json",
+      "sha256": "e68e48533d25cb4114c49dac17231267d7cdadb752336ae9d326ed2a36446d2f",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "bouncebit",
+      "path": "sources/trust-wallet/assets/blockchains/bouncebit/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/bouncebit/info/info.json",
+      "sha256": "0ab9224c196ca16acbd91a81222df8b4a718f03d519ed777548d5840fe0ac544",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "btcdiamond",
+      "path": "sources/trust-wallet/assets/blockchains/btcdiamond/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/btcdiamond/info/info.json",
+      "sha256": "c85d83b7daf9207d75a50db5fc304593424c61572bc61faa4b1296274babdf6a",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "callisto",
+      "path": "sources/trust-wallet/assets/blockchains/callisto/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/callisto/info/info.json",
+      "sha256": "61a247fdb58993d1e0578b95201b93ff6cd37e97f834d65d316d073d3594abcf",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "cardano",
+      "path": "sources/trust-wallet/assets/blockchains/cardano/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/cardano/info/info.json",
+      "sha256": "33766123277080b0714454be17ebee69415362602983684c13aec453cd8939f8",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "celo",
+      "path": "sources/trust-wallet/assets/blockchains/celo/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/celo/info/info.json",
+      "sha256": "0ced73b48693528961d645751e84e61b48a8772e98310f4b0cab194e81920eee",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "cfxevm",
+      "path": "sources/trust-wallet/assets/blockchains/cfxevm/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/cfxevm/info/info.json",
+      "sha256": "c7c82314b26e4f6d7b6266982c3d11963fac2043ea78ad6cbd3fd12a7975b389",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "classic",
+      "path": "sources/trust-wallet/assets/blockchains/classic/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/classic/info/info.json",
+      "sha256": "70a1b96c0c0743726ed635e2cd951a5d7b117ee05cbbda9788d7ba9ca6760bc9",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "comdex",
+      "path": "sources/trust-wallet/assets/blockchains/comdex/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/comdex/info/info.json",
+      "sha256": "2f917cbefcca38395578f24e9c60eca943b9afdcdcb892f6e89b8dbaacb7efad",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "coreum",
+      "path": "sources/trust-wallet/assets/blockchains/coreum/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/coreum/info/info.json",
+      "sha256": "d82b4f7ef6a9f6343cab19277c5ff955583c137ee95e2068cc3727bc5df7b7bb",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "cosmos",
+      "path": "sources/trust-wallet/assets/blockchains/cosmos/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/cosmos/info/info.json",
+      "sha256": "c66f6824d4ed09fb892d3359f4f6a739cdb1fc2d8dc8406a071dde25a90440d5",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "crescent",
+      "path": "sources/trust-wallet/assets/blockchains/crescent/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/crescent/info/info.json",
+      "sha256": "aac6e9b54bccde049d694761afe1718f749aa10e69069b327fcf6e517cb8f697",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "cronos",
+      "path": "sources/trust-wallet/assets/blockchains/cronos/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/cronos/info/info.json",
+      "sha256": "52d38065608ef3f64ef8fee198ca669f652b9fc830f6d30749b5fa466be2e90e",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "cryptoorg",
+      "path": "sources/trust-wallet/assets/blockchains/cryptoorg/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/cryptoorg/info/info.json",
+      "sha256": "45d44047e0e119fb44ae68957401204da9121390b68b3781d6c4e1f1bb4c807b",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "dash",
+      "path": "sources/trust-wallet/assets/blockchains/dash/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/dash/info/info.json",
+      "sha256": "3e33990b99434ef80d0e3322decf6bccc24836def01f7f23b8a455985fc33e85",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "decred",
+      "path": "sources/trust-wallet/assets/blockchains/decred/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/decred/info/info.json",
+      "sha256": "13ff742ecd9a094bf6a615b10f21a0e9a2005844a140e3aa50377c81e1b6d788",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "digibyte",
+      "path": "sources/trust-wallet/assets/blockchains/digibyte/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/digibyte/info/info.json",
+      "sha256": "2b875aec39ba8855271537a98abbb43e86850c016c3a56bb3b6c367ff2e1109e",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "doge",
+      "path": "sources/trust-wallet/assets/blockchains/doge/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/doge/info/info.json",
+      "sha256": "cbef843241161b4dd5d2c5d27000d9ea354d47aba26245fdb2344e3b9699493b",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "ecash",
+      "path": "sources/trust-wallet/assets/blockchains/ecash/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ecash/info/info.json",
+      "sha256": "a025d37e0e3f658a535dcdfadc74e2e6294ef7cd0aa9acfe5b48e1bae71156de",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "ellaism",
+      "path": "sources/trust-wallet/assets/blockchains/ellaism/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ellaism/info/info.json",
+      "sha256": "c809feee5c3badc19f0289f5dee303b5744e4955c4c7aed5d270680c7a1b084f",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "elrond",
+      "path": "sources/trust-wallet/assets/blockchains/elrond/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/elrond/info/info.json",
+      "sha256": "b4e33f76aa2dbfd99bc2c3b038fb37ee7d10863e4e5af818c01e90ccf249413b",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "energyweb",
+      "path": "sources/trust-wallet/assets/blockchains/energyweb/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/energyweb/info/info.json",
+      "sha256": "d8ace309c02e1bb6c0a0a14f666b33d2d5910b2cee93d0e46e35b2fcf2af3d1e",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "eos",
+      "path": "sources/trust-wallet/assets/blockchains/eos/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/eos/info/info.json",
+      "sha256": "d256fe0bbacfdfab59d284801eefdf8311c0f7e07a3ec51b5e4811f2048302bb",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "ether-1",
+      "path": "sources/trust-wallet/assets/blockchains/ether-1/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ether-1/info/info.json",
+      "sha256": "75693d193556b0686effc3ea6d009e8054342dc17f7f4d1bcaec07d506d35851",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "ethereum",
+      "path": "sources/trust-wallet/assets/blockchains/ethereum/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ethereum/info/info.json",
+      "sha256": "5bf228bbcd577440dc00e5b783b680b0cfdf14504dc9d8b89340ba88d9e95502",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "ethereumpow",
+      "path": "sources/trust-wallet/assets/blockchains/ethereumpow/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ethereumpow/info/info.json",
+      "sha256": "777deef4a78bcc857fe1eccdff9e2d51271ad398756a5fc7db7e7c9159f9f1f0",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "everscale",
+      "path": "sources/trust-wallet/assets/blockchains/everscale/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/everscale/info/info.json",
+      "sha256": "73ce99dad8ecbc77d73e0d2c63fcd0910f09abb9f6f29976c869698394eb6a5d",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "evmos",
+      "path": "sources/trust-wallet/assets/blockchains/evmos/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/evmos/info/info.json",
+      "sha256": "4480b56f205909b07cfbda0cc3eabad93b168e7e1b6d4e86a3f7f4d80af2d9ac",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "fantom",
+      "path": "sources/trust-wallet/assets/blockchains/fantom/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/fantom/info/info.json",
+      "sha256": "3426a58949dcd27275507adab0e98b930ee50efa08b1b6688f2946f101759931",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "fetch",
+      "path": "sources/trust-wallet/assets/blockchains/fetch/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/fetch/info/info.json",
+      "sha256": "437c02719d399d804ab270ff9ba86c93bf0ee4f2669655075486ba0386b508af",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "filecoin",
+      "path": "sources/trust-wallet/assets/blockchains/filecoin/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/filecoin/info/info.json",
+      "sha256": "3182dc5a42acdb51c06b25ecf6d7c37c6eeb50a7037350381b0d934f4ebb44cf",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "fio",
+      "path": "sources/trust-wallet/assets/blockchains/fio/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/fio/info/info.json",
+      "sha256": "d32a9fb04f833ebf5ef58aef9c52b16603231cdeb9494d7c361238e309ff6916",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "firo",
+      "path": "sources/trust-wallet/assets/blockchains/firo/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/firo/info/info.json",
+      "sha256": "b4e1414d90d6bc6448e0ff911aadc7ecad1660aa88138e824e8e7b88710d9618",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "fusion",
+      "path": "sources/trust-wallet/assets/blockchains/fusion/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/fusion/info/info.json",
+      "sha256": "d2381c97b4ef240480ed62fdd9293829bf7204beba3646bf1073841e244ca37f",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "gbnb",
+      "path": "sources/trust-wallet/assets/blockchains/gbnb/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/gbnb/info/info.json",
+      "sha256": "8e4047d1a157de68240197271d542f2f08ca8f4eedc6a9662510e34fe5ccc3a7",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "gochain",
+      "path": "sources/trust-wallet/assets/blockchains/gochain/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/gochain/info/info.json",
+      "sha256": "2461cc450fff6da1049c809ec63f66bf0cb87501323b2e3617cc30b263e69339",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "goerlitestnet",
+      "path": "sources/trust-wallet/assets/blockchains/goerlitestnet/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/goerlitestnet/info/info.json",
+      "sha256": "1d3789b1262a768114d950eafb70fc88216e97ee9afca2b37095a29ae4a4b9cb",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "greenfield",
+      "path": "sources/trust-wallet/assets/blockchains/greenfield/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/greenfield/info/info.json",
+      "sha256": "3e4551bcf9c23de0d5d3ffdce7a38f51962eb896a8d5e76dcc55e50545592668",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "groestlcoin",
+      "path": "sources/trust-wallet/assets/blockchains/groestlcoin/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/groestlcoin/info/info.json",
+      "sha256": "4650f82f550386fb2921ebd31753f68f16eaee02e64402ff729f2f5e85d52bc3",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "harmony",
+      "path": "sources/trust-wallet/assets/blockchains/harmony/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/harmony/info/info.json",
+      "sha256": "ae2b5a2caafb8808f4535fa971d00983a4e00c91e3a852fe95cfb468155012ed",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "heco",
+      "path": "sources/trust-wallet/assets/blockchains/heco/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/heco/info/info.json",
+      "sha256": "80258137a4811573a8ee569d46ae6cb380561c231925650dd503e33ae2c9189a",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "hedera",
+      "path": "sources/trust-wallet/assets/blockchains/hedera/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/hedera/info/info.json",
+      "sha256": "22747188677f5d471bb8f2fa43dc542325cd5564d5943a71f8fb346b3971d0c9",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "hoo",
+      "path": "sources/trust-wallet/assets/blockchains/hoo/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/hoo/info/info.json",
+      "sha256": "0213de94ec6da172273fbbdd38666d5c5b6ecc5b5dfa46881ff5370d45a6450a",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "hypeevm",
+      "path": "sources/trust-wallet/assets/blockchains/hypeevm/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/hypeevm/info/info.json",
+      "sha256": "ba51d2f37185fdd61908659ee1bd45f66c7f069c82c23943dd7f2fa4e695cd4a",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "hyperevm",
+      "path": "sources/trust-wallet/assets/blockchains/hyperevm/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/hyperevm/info/info.json",
+      "sha256": "ba51d2f37185fdd61908659ee1bd45f66c7f069c82c23943dd7f2fa4e695cd4a",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "icon",
+      "path": "sources/trust-wallet/assets/blockchains/icon/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/icon/info/info.json",
+      "sha256": "e1b34d0f164a1246ff05da7eba3e575f573d03859da54a8d674636e3e45bf629",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "internet_computer",
+      "path": "sources/trust-wallet/assets/blockchains/internet_computer/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/internet_computer/info/info.json",
+      "sha256": "2b64cd67c6ca98046e652286f10112b31ea8fdaa231910ab0590737bac980440",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "iost",
+      "path": "sources/trust-wallet/assets/blockchains/iost/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/iost/info/info.json",
+      "sha256": "d6a6904a66c23eaae82b918cb6e544ab9668016e9c5abed2ca93a844e09edd77",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "iotex",
+      "path": "sources/trust-wallet/assets/blockchains/iotex/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/iotex/info/info.json",
+      "sha256": "e3fb4d6e8557e4b2689678487f631a9d9a1bf77890a341311429d8c9e7faa6ce",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "iotexevm",
+      "path": "sources/trust-wallet/assets/blockchains/iotexevm/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/iotexevm/info/info.json",
+      "sha256": "efd33da98c9d6089de637f288ba5b9d2a40a323b07984e403f8c0af9e32c9e62",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "iris",
+      "path": "sources/trust-wallet/assets/blockchains/iris/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/iris/info/info.json",
+      "sha256": "e00854d01bee2648e9d22baad586b43ad5ef11d8129630a5875a155633b0426c",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "juno",
+      "path": "sources/trust-wallet/assets/blockchains/juno/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/juno/info/info.json",
+      "sha256": "02a38ba2dd24be42621bcddfee6ff2ab1fbf2d1c3009292d5978fcdbf6a7a5d5",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "kava",
+      "path": "sources/trust-wallet/assets/blockchains/kava/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/kava/info/info.json",
+      "sha256": "ebdc548bed17fc3f9439bd41b1215712868e5b403ff11009f9096a5c3f3ba1a4",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "kavaevm",
+      "path": "sources/trust-wallet/assets/blockchains/kavaevm/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/kavaevm/info/info.json",
+      "sha256": "303005d0e7d65467dedd353787251922f7c37cb93a7d6c67765357f96cab48be",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "kcc",
+      "path": "sources/trust-wallet/assets/blockchains/kcc/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/kcc/info/info.json",
+      "sha256": "906f65acae5eeedffbe64b9687d3e475a0e0c2cd8e89d438663c22f1be4bc0cb",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "kin",
+      "path": "sources/trust-wallet/assets/blockchains/kin/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/kin/info/info.json",
+      "sha256": "a1370cf3a8c97bad2d87102e4abed348e91cb08bf613e4acca7c65d806f2590f",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "klaytn",
+      "path": "sources/trust-wallet/assets/blockchains/klaytn/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/klaytn/info/info.json",
+      "sha256": "f6d4ed299358239bcbe877e3ec281b00942104245b0f3652b9a1a776488aab6a",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "komodo",
+      "path": "sources/trust-wallet/assets/blockchains/komodo/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/komodo/info/info.json",
+      "sha256": "6eb4722feddb621d9c354686e71da2b20e7d2b22e65264621da4942ed8729361",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "kujira",
+      "path": "sources/trust-wallet/assets/blockchains/kujira/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/kujira/info/info.json",
+      "sha256": "1458660f1f9900b9a1f132dea46517414a121ab8a5ba981fe760d1514ecd3ff3",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "kusama",
+      "path": "sources/trust-wallet/assets/blockchains/kusama/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/kusama/info/info.json",
+      "sha256": "a743635ab149e31daf2586a19bc18017b2b168621a0da46cafb59c4ed44f3a53",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "linea",
+      "path": "sources/trust-wallet/assets/blockchains/linea/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/linea/info/info.json",
+      "sha256": "d5cd61387d48457f80f4951ba568cb0e3f7f94b2ce37a13f112bf736f596e73c",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "litecoin",
+      "path": "sources/trust-wallet/assets/blockchains/litecoin/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/litecoin/info/info.json",
+      "sha256": "61164edf1b4c60029307ca21a25558e62041263ed93de800ec07e2560e86ee61",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "loom",
+      "path": "sources/trust-wallet/assets/blockchains/loom/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/loom/info/info.json",
+      "sha256": "bac44238fa5f888680b5cfc1e5fe49c9d128a250017ea406ead5a9b8557eacd3",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "manta",
+      "path": "sources/trust-wallet/assets/blockchains/manta/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/manta/info/info.json",
+      "sha256": "978a71ee60beb0b4542f14f450b668c1468b5dfb4e5da942b51126e764e188a9",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "mantle",
+      "path": "sources/trust-wallet/assets/blockchains/mantle/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/mantle/info/info.json",
+      "sha256": "c481315fbbb570f5d27ebf5bf98ffedbada15d1d5ab877b33f3c9d61db21ebc4",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "mars",
+      "path": "sources/trust-wallet/assets/blockchains/mars/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/mars/info/info.json",
+      "sha256": "9a1d29a72c87c604ea1d6e1302a9752b3c59ed4cbf2665f567e142b195ef740a",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "megaeth",
+      "path": "sources/trust-wallet/assets/blockchains/megaeth/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/megaeth/info/info.json",
+      "sha256": "27c7c668ee574e716ca34988e2603dd78a225feabeb1130c22ef0f898a6b15b8",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "merlin",
+      "path": "sources/trust-wallet/assets/blockchains/merlin/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/merlin/info/info.json",
+      "sha256": "31d0889a26156b9980ce2420e7be8ea280d749370bb6c02610386163f997dc54",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "meter",
+      "path": "sources/trust-wallet/assets/blockchains/meter/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/meter/info/info.json",
+      "sha256": "76d9234ea82c2073eea2290d554d7cc5eb8507428ae578aa880d32558992bd8d",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "metis",
+      "path": "sources/trust-wallet/assets/blockchains/metis/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/metis/info/info.json",
+      "sha256": "b8593d76eeb36b3f25990a554501f36588dab35144361bc2ec75f594fa694695",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "monad",
+      "path": "sources/trust-wallet/assets/blockchains/monad/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/monad/info/info.json",
+      "sha256": "215b730991375b4593b1e9c522060c3f919d08a29a00a41ec1ac7381c87b40d1",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "moonbasealpha",
+      "path": "sources/trust-wallet/assets/blockchains/moonbasealpha/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/moonbasealpha/info/info.json",
+      "sha256": "ac5ee31f9b9b7937cda3d1f92e69e907c7642dd01d4415ffa7c2a081381927b7",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "moonbeam",
+      "path": "sources/trust-wallet/assets/blockchains/moonbeam/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/moonbeam/info/info.json",
+      "sha256": "59a31f8818d51e2033d06e63a07548035924b3fb2371e4553a73f1c282a54a55",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "moonriver",
+      "path": "sources/trust-wallet/assets/blockchains/moonriver/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/moonriver/info/info.json",
+      "sha256": "ae5bb9f3c3e8de4ab469504aae7cabd5aab0be37e758c0fcde4533576f5c04e0",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "nano",
+      "path": "sources/trust-wallet/assets/blockchains/nano/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/nano/info/info.json",
+      "sha256": "fef16d67bfd3d64601015f03c2a077a43246c29db570e1a37cf3fc9a7acc5460",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "nativecanto",
+      "path": "sources/trust-wallet/assets/blockchains/nativecanto/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/nativecanto/info/info.json",
+      "sha256": "31e3ec26e8ba5ea8c6f18429b2761588e4b6c27eab5f052b5c22ab2a62f34ac6",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "nativeevmos",
+      "path": "sources/trust-wallet/assets/blockchains/nativeevmos/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/nativeevmos/info/info.json",
+      "sha256": "392d78f8917641cba96579c5e41e9b11fab91f7f5c8a207aef5b0aa1db089a00",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "nativeinjective",
+      "path": "sources/trust-wallet/assets/blockchains/nativeinjective/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/nativeinjective/info/info.json",
+      "sha256": "51bed9dad50ce549e13ac25c5b38dc410cda2c04da6d6900eb22d6855700e852",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "near",
+      "path": "sources/trust-wallet/assets/blockchains/near/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/near/info/info.json",
+      "sha256": "1e0a34b46d114c6aafc5cc99bd448bd9264fbb82e492bf87b592421997690f90",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "neblio",
+      "path": "sources/trust-wallet/assets/blockchains/neblio/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/neblio/info/info.json",
+      "sha256": "00ee39b9840adc6eaaeadc9a4cbed8730638e02a0bd074eee82291375a5e3508",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "nebulas",
+      "path": "sources/trust-wallet/assets/blockchains/nebulas/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/nebulas/info/info.json",
+      "sha256": "0c52bc0a4990089caca17026d3638fd21be84c53f33bb613864f4fcaa61911b2",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "neo",
+      "path": "sources/trust-wallet/assets/blockchains/neo/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/neo/info/info.json",
+      "sha256": "f73a4a180d172b81b1615229c90c96dbcfc398bee8a401241989f159560a55eb",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "neon",
+      "path": "sources/trust-wallet/assets/blockchains/neon/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/neon/info/info.json",
+      "sha256": "ebad9f248e8350bee23e40193b58eec467fca97205c2619a4b1bcef5f3b2499d",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "nervos",
+      "path": "sources/trust-wallet/assets/blockchains/nervos/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/nervos/info/info.json",
+      "sha256": "bc57a9350ec186bb74aa539e6017b470651275256dfb46c92402f446a8c1cf86",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "neutron",
+      "path": "sources/trust-wallet/assets/blockchains/neutron/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/neutron/info/info.json",
+      "sha256": "0644ea27921e5de5d36106181e017ce139841107c1cede25d6b864434ead5fb3",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "neutrontestnet",
+      "path": "sources/trust-wallet/assets/blockchains/neutrontestnet/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/neutrontestnet/info/info.json",
+      "sha256": "c3b10c4f704c316007e867227fb646c4f298dfa4bd34ccf49ed20474b2ef12ee",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "nimiq",
+      "path": "sources/trust-wallet/assets/blockchains/nimiq/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/nimiq/info/info.json",
+      "sha256": "a11ef4bc7872dc7af224f89336d823b3102ffe0bbd462ef6438b19ac474e492a",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "noble",
+      "path": "sources/trust-wallet/assets/blockchains/noble/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/noble/info/info.json",
+      "sha256": "095217e5689a8ff7ca98fceb58db6b5737776051231861584e2c004ac7981dbc",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "nuls",
+      "path": "sources/trust-wallet/assets/blockchains/nuls/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/nuls/info/info.json",
+      "sha256": "e4c8d384ab1865dc31cfb87ff3158c616626d26e649fb71cc53b775e8b71a6ed",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "oasis",
+      "path": "sources/trust-wallet/assets/blockchains/oasis/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/oasis/info/info.json",
+      "sha256": "816181a3dda48acfe2ff3451a5dbcf53b6df2a85c88957569193475ca1c3cbe1",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "okc",
+      "path": "sources/trust-wallet/assets/blockchains/okc/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/okc/info/info.json",
+      "sha256": "c26bbdac0f511f46c71ef3402086767340a92faaaf9113aa255e132891e9f008",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "okx",
+      "path": "sources/trust-wallet/assets/blockchains/okx/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/okx/info/info.json",
+      "sha256": "d14aee2fdec35e94f5063f5ef144be0d5bbb2677533f3abf29d65e429319f07c",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "okxchain",
+      "path": "sources/trust-wallet/assets/blockchains/okxchain/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/okxchain/info/info.json",
+      "sha256": "15127083a7229a1b514736b0eb56771b796d4e8a6251ba8453df1d8f1acc143a",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "ontology",
+      "path": "sources/trust-wallet/assets/blockchains/ontology/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ontology/info/info.json",
+      "sha256": "4d0a4f2c0b54d976da575994f02524cbe5f0c42a52c0944d9d15a223e1771679",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "opbnb",
+      "path": "sources/trust-wallet/assets/blockchains/opbnb/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/opbnb/info/info.json",
+      "sha256": "0b545961e79338f0d217da9870d963a46f62780df03332133b543e1213452886",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "optimism",
+      "path": "sources/trust-wallet/assets/blockchains/optimism/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/optimism/info/info.json",
+      "sha256": "eb2e1cbecca6de394acbfd3e43d5bbbe673f47662fbc8d2a75a15c38d5b7ad96",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "optimismgoerli",
+      "path": "sources/trust-wallet/assets/blockchains/optimismgoerli/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/optimismgoerli/info/info.json",
+      "sha256": "0d69ab46c1e4b3cf737b0a5cc059308868993ca1484fcf8278c7d8863ae7b924",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "osmosis",
+      "path": "sources/trust-wallet/assets/blockchains/osmosis/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/osmosis/info/info.json",
+      "sha256": "2fe2f151749b573a64967efadea00aef83c9ae012571d31715f88b2157be7c4d",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "pactus",
+      "path": "sources/trust-wallet/assets/blockchains/pactus/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/pactus/info/info.json",
+      "sha256": "f1309550be4575bf288eaffcd0c88ff606fa2757d4d16f914dd2bda83d1450e2",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "persistence",
+      "path": "sources/trust-wallet/assets/blockchains/persistence/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/persistence/info/info.json",
+      "sha256": "fa0a612f1078462cda7ac659401e040fe0a6be56d7eea6d6752d51e387293515",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "pivx",
+      "path": "sources/trust-wallet/assets/blockchains/pivx/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/pivx/info/info.json",
+      "sha256": "53aa51be953d4249ffe0fb3e1225e8754cabf1436b38023ed657d1f24ba95648",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "plasma",
+      "path": "sources/trust-wallet/assets/blockchains/plasma/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/plasma/info/info.json",
+      "sha256": "330973f0a2a621bbac60cbcb6aa6a627d9ec72246917fad5cdea58ff60d51465",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "platon",
+      "path": "sources/trust-wallet/assets/blockchains/platon/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/platon/info/info.json",
+      "sha256": "2729e5629e790e3899f2cbdb4c2a442518ac43a3d526f17f1856c7cae115e2a0",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "poa",
+      "path": "sources/trust-wallet/assets/blockchains/poa/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/poa/info/info.json",
+      "sha256": "ded338c20f1a345114ee7cedb27385d2f001748968a07eba7e7a750e213630cc",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "polkadot",
+      "path": "sources/trust-wallet/assets/blockchains/polkadot/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/polkadot/info/info.json",
+      "sha256": "a87bc40f92928d190e131ec8dce11424f570208c16caca09c847e59eca71d027",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "polygon",
+      "path": "sources/trust-wallet/assets/blockchains/polygon/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/polygon/info/info.json",
+      "sha256": "f678cb88aab2f6d6f4c1e754e1be761b7af1881e6cb15fa08e83b5c5d89c72bc",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "polygonmumbai",
+      "path": "sources/trust-wallet/assets/blockchains/polygonmumbai/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/polygonmumbai/info/info.json",
+      "sha256": "db6df53d8c632601e86641690566de23bb96fb374ec025d99b08c4dc3d1f7df9",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "polygonzkevm",
+      "path": "sources/trust-wallet/assets/blockchains/polygonzkevm/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/polygonzkevm/info/info.json",
+      "sha256": "89c0e37d53a3ba7040f325acc8619b520b1ad9983b5a63a7873a8ca0920459a5",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "qtum",
+      "path": "sources/trust-wallet/assets/blockchains/qtum/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/qtum/info/info.json",
+      "sha256": "e8442956498ffebda9343fa91cf5f15c494671437b45c949e389d1c6c8d38b80",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "quasar",
+      "path": "sources/trust-wallet/assets/blockchains/quasar/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/quasar/info/info.json",
+      "sha256": "6e9809520891d938078018fda1bdddb1cdf7eedbb9f3e2475d67e07d3061679f",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "ravencoin",
+      "path": "sources/trust-wallet/assets/blockchains/ravencoin/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ravencoin/info/info.json",
+      "sha256": "c831eaca093d7eb71114e437ca226d7caefa56e18cef3e5b3b4a2c7b5c4347c2",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "ripple",
+      "path": "sources/trust-wallet/assets/blockchains/ripple/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ripple/info/info.json",
+      "sha256": "66e969fb67a7eb92f7154ecbbef46f268492cdcc962bc8630031ffd902a09bb6",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "robinhoodchain",
+      "path": "sources/trust-wallet/assets/blockchains/robinhoodchain/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/robinhoodchain/info/info.json",
+      "sha256": "29bfb4e37d806e4b6483fcd88b5aec217e256a42b6139b13e3a19bacf5c8cf3a",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "ronin",
+      "path": "sources/trust-wallet/assets/blockchains/ronin/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ronin/info/info.json",
+      "sha256": "8d5ce668b9a3680e7b6e4acecf96cfc57caa6d73cbbe3270abc2bbee98b56846",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "rootstock",
+      "path": "sources/trust-wallet/assets/blockchains/rootstock/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/rootstock/info/info.json",
+      "sha256": "609ce3651d3794c2fa279d234d7e8fe53ac28bcea3af8301e274244857583608",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "scroll",
+      "path": "sources/trust-wallet/assets/blockchains/scroll/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/scroll/info/info.json",
+      "sha256": "aab31b49ff5235da8c0e90d6b4eff1eb8478a0072b88ba8a96f5c5a463a95e06",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "secret",
+      "path": "sources/trust-wallet/assets/blockchains/secret/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/secret/info/info.json",
+      "sha256": "6f5df78e7b99892f9ab12248c80a982da69ee6bec9bfba27eb95c36109e7e3e0",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "sei",
+      "path": "sources/trust-wallet/assets/blockchains/sei/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/sei/info/info.json",
+      "sha256": "e670932aff3b19ecb8a4b1fe51f42a33cec6c218e516ff8855412c3d011b229d",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "seievm",
+      "path": "sources/trust-wallet/assets/blockchains/seievm/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/seievm/info/info.json",
+      "sha256": "bef89d228646b4400cb4427eb2112112f32d70213c9f7eae27bc26e1f4d1317e",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "sepolia",
+      "path": "sources/trust-wallet/assets/blockchains/sepolia/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/sepolia/info/info.json",
+      "sha256": "04eaab18abf8a192ce8c39de2110dcee91c257196d536f123cb1846b049ca212",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "smartbch",
+      "path": "sources/trust-wallet/assets/blockchains/smartbch/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/smartbch/info/info.json",
+      "sha256": "bcc14b55830629938c78fd17cc31de4505afb6ac0db545e953bbcb375baad603",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "smartchain",
+      "path": "sources/trust-wallet/assets/blockchains/smartchain/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/smartchain/info/info.json",
+      "sha256": "9888dd19b8ace07b4a705771770ab5140129ba43ec4ce6e95932dd63af204278",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "solana",
+      "path": "sources/trust-wallet/assets/blockchains/solana/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/solana/info/info.json",
+      "sha256": "62397cd30a02832efd331625fd24a8fed7ac410a17138266781d06ec848cf1bd",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "sommelier",
+      "path": "sources/trust-wallet/assets/blockchains/sommelier/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/sommelier/info/info.json",
+      "sha256": "3dad768ab6b24382449ab51dc1e6e3e69ae8b06e4b2e21a9119b34de7f83940a",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "sonic",
+      "path": "sources/trust-wallet/assets/blockchains/sonic/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/sonic/info/info.json",
+      "sha256": "ae6a262612b13e6206fd9fed17f0827175444ccb1e645ba5dffbc68315e0d096",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "stargaze",
+      "path": "sources/trust-wallet/assets/blockchains/stargaze/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/stargaze/info/info.json",
+      "sha256": "3a45ec2526a63b351b54f1082b298612553015c7e9c2eebcb30ca51d8ddc8e8c",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "steem",
+      "path": "sources/trust-wallet/assets/blockchains/steem/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/steem/info/info.json",
+      "sha256": "5984a0faf37ae0ee4550cdb9fe555641f08cb600c4f28997c13580316de03718",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "stellar",
+      "path": "sources/trust-wallet/assets/blockchains/stellar/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/stellar/info/info.json",
+      "sha256": "e55136ef71132f68308fd45be872ee8cbc8dbff4f4ea29ac9bb52a77d8953490",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "stratis",
+      "path": "sources/trust-wallet/assets/blockchains/stratis/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/stratis/info/info.json",
+      "sha256": "1bc165015ba3c99a46537f7e0a6e3ff2cdb811c6e21d571b64baf736973871c8",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "stride",
+      "path": "sources/trust-wallet/assets/blockchains/stride/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/stride/info/info.json",
+      "sha256": "77ba45b0c71ca59298cbe3f9b3cdf09a6cf82a50982a8cbbbccc26c69996f32e",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "sui",
+      "path": "sources/trust-wallet/assets/blockchains/sui/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/sui/info/info.json",
+      "sha256": "5fda31c56befa6cc7953764080793843fa7dc6ff93b8c6eb5973fb0f1ec49afe",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "syscoin",
+      "path": "sources/trust-wallet/assets/blockchains/syscoin/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/syscoin/info/info.json",
+      "sha256": "e537c2e71ed508799dd359ff86ad28fa2c1858123795feb4c8c7918572e24f30",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "teritori",
+      "path": "sources/trust-wallet/assets/blockchains/teritori/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/teritori/info/info.json",
+      "sha256": "87f66423a2dd08c270f3fa9238933f5767453242a5997bc68b24e67a01872cad",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "terra",
+      "path": "sources/trust-wallet/assets/blockchains/terra/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/terra/info/info.json",
+      "sha256": "b9a55725555850a70852abbd93e30bc34ebf26274e5d7abbcb69b528d058cfb4",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "terrav2",
+      "path": "sources/trust-wallet/assets/blockchains/terrav2/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/terrav2/info/info.json",
+      "sha256": "3e2e6382b54d345bc5873a5aa4a745648691ea12a47c1cce70ad187bab8636c6",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "tezos",
+      "path": "sources/trust-wallet/assets/blockchains/tezos/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/tezos/info/info.json",
+      "sha256": "e8cc8009367cc81da7bbb9e36d8a7dda73658e4cd0b89222f757288ed980f017",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "tftm",
+      "path": "sources/trust-wallet/assets/blockchains/tftm/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/tftm/info/info.json",
+      "sha256": "fcf9909348113af9cf63542e735e3886d2e4aeb6b34046ceb63d660f0c2fa58d",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "theta",
+      "path": "sources/trust-wallet/assets/blockchains/theta/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/theta/info/info.json",
+      "sha256": "435e812f92dfbfc2e1a74846a9e8e6d52b3ab96c3143884f437bec2891475525",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "thorchain",
+      "path": "sources/trust-wallet/assets/blockchains/thorchain/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/thorchain/info/info.json",
+      "sha256": "c4307478389d378e662cc69799d704615ec7251309efe10854f057b8f65f3367",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "thundertoken",
+      "path": "sources/trust-wallet/assets/blockchains/thundertoken/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/thundertoken/info/info.json",
+      "sha256": "874ec6cf63cd8e00c1949971ae4737eecc1e893c920bf40bc78ae76215121a14",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "tia",
+      "path": "sources/trust-wallet/assets/blockchains/tia/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/tia/info/info.json",
+      "sha256": "5580a61df3872d1ea04227208f273e133cfff44d1cc0d44deca115963e0a30c9",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "tomochain",
+      "path": "sources/trust-wallet/assets/blockchains/tomochain/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/tomochain/info/info.json",
+      "sha256": "0260c955ff19dbf77567c6dc9b4fd4c22d0ebdfda142de7bb15d116a774f5845",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "ton",
+      "path": "sources/trust-wallet/assets/blockchains/ton/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ton/info/info.json",
+      "sha256": "92159ad303de446ea2bf441b7969c864aac22eb926da5eedfe9fd2128858d8ab",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "tron",
+      "path": "sources/trust-wallet/assets/blockchains/tron/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/tron/info/info.json",
+      "sha256": "3fdf34ba9c3e4e46f59b86e49a71c02dfd630ed0c48fc45c83c9270afcc467e0",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "umee",
+      "path": "sources/trust-wallet/assets/blockchains/umee/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/umee/info/info.json",
+      "sha256": "9754b18c96adfff8070ed63e2b04b06bac31d649315d327da7622b298c4bdacf",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "vechain",
+      "path": "sources/trust-wallet/assets/blockchains/vechain/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/vechain/info/info.json",
+      "sha256": "2e32cbdc2858bd93de67600d29fe1767913c358c96a975ac3e0e157c3543111b",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "verge",
+      "path": "sources/trust-wallet/assets/blockchains/verge/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/verge/info/info.json",
+      "sha256": "8fdb87af6147aab6bc4076086c4ca65a3a4bdb13cf19b4cb93c3aac41f83a44f",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "viacoin",
+      "path": "sources/trust-wallet/assets/blockchains/viacoin/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/viacoin/info/info.json",
+      "sha256": "e67e29b6da84569efa9bbfd7f0f0fe3ac60d4bc8b13066e637ab5316df2c2106",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "wanchain",
+      "path": "sources/trust-wallet/assets/blockchains/wanchain/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/wanchain/info/info.json",
+      "sha256": "8daa8839e3e5143fd8820d615e0ffd950042aa83b5469e3079db137ac597a1b8",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "waves",
+      "path": "sources/trust-wallet/assets/blockchains/waves/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/waves/info/info.json",
+      "sha256": "50029e8572d40d308d5344db7f047ecaf46e86e316d677964a402928e50f0405",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "wemix",
+      "path": "sources/trust-wallet/assets/blockchains/wemix/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/wemix/info/info.json",
+      "sha256": "e5ab52621b256d1541fa458a22668b282535f661c9875df980768b8dfe1e9a5b",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "xdai",
+      "path": "sources/trust-wallet/assets/blockchains/xdai/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/xdai/info/info.json",
+      "sha256": "296c72858ca045f0ce761b5b0f74b6cafc9b7d41539793cd996d06fd212c6e4f",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "xdc",
+      "path": "sources/trust-wallet/assets/blockchains/xdc/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/xdc/info/info.json",
+      "sha256": "5827ea68f4f99070c7ff5e1d98e4a342e271dbec4f9313edec2764ae1b2eb7cc",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "xrplevm",
+      "path": "sources/trust-wallet/assets/blockchains/xrplevm/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/xrplevm/info/info.json",
+      "sha256": "037a4edba49622ae74d30f503381b34a8c90a96a62b8e4bd135e750567a42afc",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "zcash",
+      "path": "sources/trust-wallet/assets/blockchains/zcash/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/zcash/info/info.json",
+      "sha256": "8f48c90b0c5a88ae251509498d584c3046cf4cdbce9480e107dc42d8d0a001d4",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "zelcash",
+      "path": "sources/trust-wallet/assets/blockchains/zelcash/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/zelcash/info/info.json",
+      "sha256": "28137f1fa29d752ea051cc250502fdb1dce394bce90ba0d559481291c12679a7",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "zen",
+      "path": "sources/trust-wallet/assets/blockchains/zen/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/zen/info/info.json",
+      "sha256": "c75d2e5e7056a7b0fe3f9c5102f655d050f083b4bc894f2c6347184243447d92",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "zetachain",
+      "path": "sources/trust-wallet/assets/blockchains/zetachain/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/zetachain/info/info.json",
+      "sha256": "28a90b5af11afc3d0dc25b11ed50d78767934ce427912cd150b743d2838a2296",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "zetaevm",
+      "path": "sources/trust-wallet/assets/blockchains/zetaevm/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/zetaevm/info/info.json",
+      "sha256": "ebbb92c5d2a7918a0681d25063eba063b7fee5a92d09143239ea16fa5142e5ef",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "zilliqa",
+      "path": "sources/trust-wallet/assets/blockchains/zilliqa/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/zilliqa/info/info.json",
+      "sha256": "7f62b60997aa5546ee31c9f621847bfe78fafb87bae72599b66fc658e4273c20",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "zklink",
+      "path": "sources/trust-wallet/assets/blockchains/zklink/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/zklink/info/info.json",
+      "sha256": "1d828b8ff84973b99a4cf2d716912eb460408f7bef050e5e3776df75d66b3b3e",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "blockchain": "zksync",
+      "path": "sources/trust-wallet/assets/blockchains/zksync/info/info.json",
+      "url": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/zksync/info/info.json",
+      "sha256": "8d92e821dfa216c40ab6fdee3379d00e9cc93ee57b526a874c51d9dec72b1bca",
+      "status": "SUCCESS",
+      "error": null
+    }
+  ]
+}

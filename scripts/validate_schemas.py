@@ -183,6 +183,71 @@ def validate_catalog_data(schemas, registry):
         )
 
     return errors
+def validate_trustwallet_assets_data(schemas, registry):
+    errors = []
+
+    schema = schemas.get("trustwallet-assets-info.schema.json")
+
+    if schema is None:
+        return ["Missing trustwallet-assets-info.schema.json"]
+
+    assets_dir = (
+        ROOT_DIR
+        / "sources"
+        / "trust-wallet"
+        / "assets"
+        / "blockchains"
+    )
+
+    if not assets_dir.exists():
+        return [f"Missing Trust Wallet Assets directory: {assets_dir}"]
+
+    files = sorted(assets_dir.glob("*/info/info.json"))
+
+    if not files:
+        return ["No Trust Wallet Assets info.json files found"]
+
+    try:
+        validator = Draft202012Validator(
+            schema,
+            registry=registry
+        )
+    except Exception as error:
+        return [f"Cannot create Trust Wallet Assets validator: {error}"]
+
+    valid_count = 0
+
+    for path in files:
+        try:
+            data = load_json(path)
+
+            file_errors = list(validator.iter_errors(data))
+
+            if file_errors:
+                for error in file_errors:
+                    location = ".".join(
+                        str(part) for part in error.absolute_path
+                    ) or "<root>"
+
+                    errors.append(
+                        f"{path.relative_to(ROOT_DIR)} "
+                        f"at {location}: {error.message}"
+                    )
+            else:
+                valid_count += 1
+
+        except Exception as error:
+            errors.append(
+                f"Cannot validate {path.relative_to(ROOT_DIR)}: {error}"
+            )
+
+    if not errors:
+        print(
+            f"[OK] Trust Wallet Assets data validated: "
+            f"{valid_count} info.json files"
+        )
+
+    return errors
 
 
 def validate_trustwallet_assets_data(schemas, registry):
@@ -363,6 +428,9 @@ def main():
 
         errors.extend(
             validate_catalog_data(schemas, registry)
+        )
+        errors.extend(
+            validate_trustwallet_assets_data(schemas, registry)
         )
 
         errors.extend(

@@ -90,4 +90,8 @@
     }
   },
   "additionalProperties": true
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 651f1bb (Add Trust Wallet Assets source inventory and validation)

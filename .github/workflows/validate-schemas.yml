@@ -6,12 +6,16 @@ on:
       - main
     paths:
       - "schemas/**"
+      - "catalog/**"
+      - "sources/trust-wallet/assets/**"
       - "scripts/validate_schemas.py"
       - ".github/workflows/validate-schemas.yml"
 
   pull_request:
     paths:
       - "schemas/**"
+      - "catalog/**"
+      - "sources/trust-wallet/assets/**"
       - "scripts/validate_schemas.py"
       - ".github/workflows/validate-schemas.yml"
 
