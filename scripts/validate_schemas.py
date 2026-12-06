@@ -16,6 +16,7 @@ SCHEMA_FILES = [
     "project.schema.json",
     "source-reference.schema.json",
     "chainlist-network.schema.json",
+    "trustwallet-assets-info.schema.json",
 ]
 
 
@@ -124,6 +125,7 @@ def collect_references(value, base_uri, references):
                 references
             )
 
+
 def validate_catalog_data(schemas, registry):
     errors = []
 
@@ -182,6 +184,119 @@ def validate_catalog_data(schemas, registry):
 
     return errors
 
+
+def validate_trustwallet_assets_data(schemas, registry):
+    errors = []
+
+    assets_root = (
+        ROOT_DIR
+        / "sources"
+        / "trust-wallet"
+        / "assets"
+        / "blockchains"
+    )
+
+    if not assets_root.exists():
+        return [
+            "Missing Trust Wallet Assets directory: "
+            f"{assets_root}"
+        ]
+
+    schema = schemas.get(
+        "trustwallet-assets-info.schema.json"
+    )
+
+    if schema is None:
+        return [
+            "Missing trustwallet-assets-info.schema.json"
+        ]
+
+    files = sorted(
+        assets_root.glob("*/info/info.json")
+    )
+
+    if not files:
+        return [
+            "No Trust Wallet Assets info.json files found."
+        ]
+
+    try:
+        validator = Draft202012Validator(
+            schema,
+            registry=registry
+        )
+
+    except Exception as error:
+        return [
+            f"Cannot create Trust Wallet Assets validator: {error}"
+        ]
+
+    valid_count = 0
+
+    for path in files:
+        try:
+            data = load_json(path)
+
+        except json.JSONDecodeError as error:
+            errors.append(
+                f"Invalid JSON in {path.relative_to(ROOT_DIR)}: "
+                f"line {error.lineno}, column {error.colno}"
+            )
+            continue
+
+        except OSError as error:
+            errors.append(
+                f"Cannot read {path.relative_to(ROOT_DIR)}: {error}"
+            )
+            continue
+
+        try:
+            file_errors = list(
+                validator.iter_errors(data)
+            )
+
+        except Exception as error:
+            errors.append(
+                f"Validation failed for "
+                f"{path.relative_to(ROOT_DIR)}: {error}"
+            )
+            continue
+
+        if file_errors:
+            for error in file_errors:
+                location = ".".join(
+                    str(part) for part in error.absolute_path
+                )
+
+                if not location:
+                    location = "<root>"
+
+                errors.append(
+                    f"Trust Wallet validation error in "
+                    f"{path.relative_to(ROOT_DIR)} "
+                    f"at {location}: {error.message}"
+                )
+
+        else:
+            valid_count += 1
+
+    invalid_count = len(files) - valid_count
+
+    print(
+        f"[OK] Trust Wallet Assets files checked: {len(files)}"
+    )
+
+    print(
+        f"[OK] Trust Wallet Assets valid: {valid_count}"
+    )
+
+    print(
+        f"[INFO] Trust Wallet Assets invalid: {invalid_count}"
+    )
+
+    return errors
+
+
 def validate_references(schemas, registry):
     errors = []
 
@@ -216,6 +331,8 @@ def validate_references(schemas, registry):
                 )
 
     return errors
+
+
 def main():
     print("Starting UpTiVest schema validation...\n")
 
@@ -223,8 +340,10 @@ def main():
 
     if errors:
         print("\nVALIDATION FAILED:")
+
         for error in errors:
             print(f"- {error}")
+
         sys.exit(1)
 
     errors.extend(
@@ -246,6 +365,13 @@ def main():
             validate_catalog_data(schemas, registry)
         )
 
+        errors.extend(
+            validate_trustwallet_assets_data(
+                schemas,
+                registry
+            )
+        )
+
     print()
 
     if errors:
@@ -256,8 +382,9 @@ def main():
 
         sys.exit(1)
 
-    print("All schemas passed validation.")
+    print("All schemas and source data passed validation.")
     sys.exit(0)
-    
+
+
 if __name__ == "__main__":
     main()
