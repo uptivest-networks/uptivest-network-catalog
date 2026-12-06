@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "reconciliationId": "trust-wallet-assets-wallet-core",
+  "verifiedAt": "2026-12-06T14:18:56.693220+00:00",
+  "sources": {
+    "walletCore": {
+      "source": "Trust Wallet Wallet Core",
+      "repository": "https://github.com/trustwallet/wallet-core",
+      "branch": "master",
+      "rawDataReference": "sources/trust-wallet/wallet-core/registry.json",
+      "sha256": "9b6d3202e009dc5634531b84b4590d3d3fe6d08f1205f93f8eaae98444017240",
+      "etag": "\"ad8c838834c772cf727fae322e5659e222b07afc33e11326579d1b2ddc6ed403\"",
+      "downloadedAt": null
+    },
+    "trustWalletAssets": {
+      "source": "Trust Wallet Assets",
+      "repository": "https://github.com/trustwallet/assets",
+      "branch": "master",
+      "rawDataReference": "sources/trust-wallet/assets/blockchains/",
+      "downloadReportReference": "trustwallet-assets-download-report.json",
+      "downloadedAt": null
+    }
+  },
+  "matches": [
+    {
+      "walletCore": {
+        "id": "fetchai",
+        "name": "FetchAI",
+        "blockchain": "Cosmos",
+        "symbol": "FET",
+        "coinId": 12000118,
+        "rawDataReference": "sources/trust-wallet/wallet-core/registry.json",
+        "rawDataRecordKey": "id=fetchai",
+        "rawDataSha256": "9b6d3202e009dc5634531b84b4590d3d3fe6d08f1205f93f8eaae98444017240"
+      },
+      "trustWalletAssets": {
+        "directory": "fetch",
+        "name": "FETCH.AI",
+        "symbol": "FET",
+        "website": "https://fetch.ai/",
+        "explorer": "https://www.mintscan.io/fetchai",
+        "rawDataReference": "sources/trust-wallet/assets/blockchains/fetch/info/info.json",
+        "rawDataRecordKey": "directory=fetch",
+        "rawDataSha256": "437c02719d399d804ab270ff9ba86c93bf0ee4f2669655075486ba0386b508af"
+      },
+      "matchStatus": "MATCHED",
+      "confidence": "VERY_HIGH",
+      "evidence": [
+        "Both records use the symbol FET.",
+        "Both records reference the Fetch.ai website.",
+        "Both records reference the Mintscan Fetch.ai explorer.",
+        "The Assets record identifies the same Fetch.ai project."
+      ],
+      "discrepancies": [],
+      "decisionRationale": "The project identity, symbol, website and explorer evidence strongly support that both source records refer to the same network."
+    },
+    {
+      "walletCore": {
+        "id": "kaia",
+        "name": "Kaia",
+        "blockchain": "Ethereum",
+        "symbol": "KAIA",
+        "coinId": 10008217,
+        "rawDataReference": "sources/trust-wallet/wallet-core/registry.json",
+        "rawDataRecordKey": "id=kaia",
+        "rawDataSha256": "9b6d3202e009dc5634531b84b4590d3d3fe6d08f1205f93f8eaae98444017240"
+      },
+      "trustWalletAssets": {
+        "directory": "klaytn",
+        "name": "kaia",
+        "symbol": "KAIA",
+        "website": "https://kaia.io",
+        "explorer": "https://kaiascan.io",
+        "rawDataReference": "sources/trust-wallet/assets/blockchains/klaytn/info/info.json",
+        "rawDataRecordKey": "directory=klaytn",
+        "rawDataSha256": "f6d4ed299358239bcbe877e3ec281b00942104245b0f3652b9a1a776488aab6a"
+      },
+      "matchStatus": "MATCHED",
+      "confidence": "VERY_HIGH",
+      "evidence": [
+        "Both records use the symbol KAIA.",
+        "Both records reference the Kaia website.",
+        "Both records reference the Kaiascan explorer.",
+        "The Assets directory is named klaytn, but its info record identifies Kaia."
+      ],
+      "discrepancies": [
+        "The Assets directory name klaytn differs from the Wallet Core record ID kaia."
+      ],
+      "decisionRationale": "The source record content strongly supports the same network identity. The legacy directory name is retained as source provenance and is not treated as canonical identity."
+    },
+    {
+      "walletCore": {
+        "id": "Nebl",
+        "name": "Nebl",
+        "blockchain": "Verge",
+        "symbol": "NEBL",
+        "coinId": 146,
+        "rawDataReference": "sources/trust-wallet/wallet-core/registry.json",
+        "rawDataRecordKey": "id=Nebl",
+        "rawDataSha256": "9b6d3202e009dc5634531b84b4590d3d3fe6d08f1205f93f8eaae98444017240"
+      },
+      "trustWalletAssets": {
+        "directory": "neblio",
+        "name": "Neblio",
+        "symbol": "NEBL",
+        "website": "https://nebl.io",
+        "explorer": "https://explorer.nebl.io",
+        "rawDataReference": "sources/trust-wallet/assets/blockchains/neblio/info/info.json",
+        "rawDataRecordKey": "directory=neblio",
+        "rawDataSha256": "00ee39b9840adc6eaaeadc9a4cbed8730638e02a0bd074eee82291375a5e3508"
+      },
+      "matchStatus": "MATCHED",
+      "confidence": "VERY_HIGH",
+      "evidence": [
+        "Both records use the symbol NEBL.",
+        "Both records reference the nebl.io website.",
+        "Both records reference the explorer.nebl.io explorer."
+      ],
+      "discrepancies": [
+        "The Wallet Core name is Nebl while the Assets name is Neblio.",
+        "Wallet Core classifies the record under blockchain family Verge. This source taxonomy is preserved and is not interpreted as network identity."
+      ],
+      "decisionRationale": "The matching symbol, website and explorer provide strong evidence of the same Nebl/Neblio network. The Wallet Core blockchain field remains unchanged as source-provided taxonomy."
+    },
+    {
+      "walletCore": {
+        "id": "viction",
+        "name": "Viction",
+        "blockchain": "Ethereum",
+        "symbol": "VIC",
+        "coinId": 889,
+        "rawDataReference": "sources/trust-wallet/wallet-core/registry.json",
+        "rawDataRecordKey": "id=viction",
+        "rawDataSha256": "9b6d3202e009dc5634531b84b4590d3d3fe6d08f1205f93f8eaae98444017240"
+      },
+      "trustWalletAssets": {
+        "directory": "tomochain",
+        "name": "Viction",
+        "symbol": "VIC",
+        "website": "https://viction.xyz/",
+        "explorer": "https://scan.tomochain.com",
+        "rawDataReference": "sources/trust-wallet/assets/blockchains/tomochain/info/info.json",
+        "rawDataRecordKey": "directory=tomochain",
+        "rawDataSha256": "0260c955ff19dbf77567c6dc9b4fd4c22d0ebdfda142de7bb15d116a774f5845"
+      },
+      "matchStatus": "POSSIBLE_MATCH",
+      "confidence": "HIGH",
+      "evidence": [
+        "Both records use the name Viction.",
+        "Both records use the symbol VIC.",
+        "Both records reference the Viction website.",
+        "The Wallet Core source repository reference retains the TomoChain project lineage."
+      ],
+      "discrepancies": [
+        "Wallet Core references the Vicscan explorer while Assets references scan.tomochain.com."
+      ],
+      "decisionRationale": "The project identity and symbol strongly suggest the same network, but the explorer discrepancy requires further verification before confirming the match."
+    },
+    {
+      "walletCore": {
+        "id": "bitcoindiamond",
+        "name": "Bitcoin Diamond",
+        "blockchain": "BitcoinDiamond",
+        "symbol": "BCD",
+        "coinId": 999,
+        "rawDataReference": "sources/trust-wallet/wallet-core/registry.json",
+        "rawDataRecordKey": "id=bitcoindiamond",
+        "rawDataSha256": "9b6d3202e009dc5634531b84b4590d3d3fe6d08f1205f93f8eaae98444017240"
+      },
+      "trustWalletAssets": {
+        "directory": "btcdiamond",
+        "name": "Bitcoin Diamond",
+        "symbol": "BCD",
+        "website": "https://www.bitcoindiamond.org",
+        "explorer": "http://explorer.btcd.io/#/",
+        "rawDataReference": "sources/trust-wallet/assets/blockchains/btcdiamond/info/info.json",
+        "rawDataRecordKey": "directory=btcdiamond",
+        "rawDataSha256": "c85d83b7daf9207d75a50db5fc304593424c61572bc61faa4b1296274babdf6a"
+      },
+      "matchStatus": "MATCHED",
+      "confidence": "VERY_HIGH",
+      "evidence": [
+        "Both records use the name Bitcoin Diamond.",
+        "Both records use the symbol BCD.",
+        "Both records reference the bitcoindiamond.org website.",
+        "Both records reference the same explorer host and path."
+      ],
+      "discrepancies": [
+        "The explorer URL differs only by a trailing slash."
+      ],
+      "decisionRationale": "The matching name, symbol, website and explorer strongly support the same network identity. The source-specific directory and URL representations are preserved."
+    }
+  ]
+}

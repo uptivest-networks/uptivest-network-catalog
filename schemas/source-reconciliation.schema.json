@@ -1,0 +1,271 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/uptivest-networks/uptivest-network-catalog/main/schemas/source-reconciliation.schema.json",
+  "title": "UpTiVest Source Reconciliation",
+  "description": "Records evidence-based reconciliation decisions between independent source records without modifying or merging raw source data.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "reconciliationId",
+    "verifiedAt",
+    "sources",
+    "matches"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "reconciliationId": {
+      "const": "trust-wallet-assets-wallet-core"
+    },
+    "verifiedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "sources": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "walletCore",
+        "trustWalletAssets"
+      ],
+      "properties": {
+        "walletCore": {
+          "$ref": "#/$defs/walletCoreSource"
+        },
+        "trustWalletAssets": {
+          "$ref": "#/$defs/trustWalletAssetsSource"
+        }
+      }
+    },
+    "matches": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/match"
+      }
+    }
+  },
+  "$defs": {
+    "walletCoreSource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "repository",
+        "branch",
+        "rawDataReference",
+        "sha256",
+        "etag",
+        "downloadedAt"
+      ],
+      "properties": {
+        "source": {
+          "const": "Trust Wallet Wallet Core"
+        },
+        "repository": {
+          "const": "https://github.com/trustwallet/wallet-core"
+        },
+        "branch": {
+          "const": "master"
+        },
+        "rawDataReference": {
+          "const": "sources/trust-wallet/wallet-core/registry.json"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-fA-F0-9]{64}$"
+        },
+        "etag": {
+          "type": "string"
+        },
+        "downloadedAt": {
+          "type": "null"
+        }
+      }
+    },
+    "trustWalletAssetsSource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "repository",
+        "branch",
+        "rawDataReference",
+        "downloadReportReference",
+        "downloadedAt"
+      ],
+      "properties": {
+        "source": {
+          "const": "Trust Wallet Assets"
+        },
+        "repository": {
+          "const": "https://github.com/trustwallet/assets"
+        },
+        "branch": {
+          "const": "master"
+        },
+        "rawDataReference": {
+          "const": "sources/trust-wallet/assets/blockchains/"
+        },
+        "downloadReportReference": {
+          "const": "trustwallet-assets-download-report.json"
+        },
+        "downloadedAt": {
+          "type": "null"
+        }
+      }
+    },
+    "walletCoreRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "blockchain",
+        "symbol",
+        "rawDataReference",
+        "rawDataRecordKey",
+        "rawDataSha256"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "blockchain": {
+          "type": "string",
+          "minLength": 1
+        },
+        "symbol": {
+          "type": "string",
+          "minLength": 1
+        },
+        "coinId": {
+          "type": "integer"
+        },
+        "rawDataReference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rawDataRecordKey": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rawDataSha256": {
+          "type": "string",
+          "pattern": "^[a-fA-F0-9]{64}$"
+        }
+      }
+    },
+    "trustWalletAssetsRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "directory",
+        "name",
+        "symbol",
+        "rawDataReference",
+        "rawDataRecordKey",
+        "rawDataSha256"
+      ],
+      "properties": {
+        "directory": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "symbol": {
+          "type": "string",
+          "minLength": 1
+        },
+        "website": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "explorer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rawDataReference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rawDataRecordKey": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rawDataSha256": {
+          "type": "string",
+          "pattern": "^[a-fA-F0-9]{64}$"
+        }
+      }
+    },
+    "match": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "walletCore",
+        "trustWalletAssets",
+        "matchStatus",
+        "confidence",
+        "evidence",
+        "discrepancies",
+        "decisionRationale"
+      ],
+      "properties": {
+        "walletCore": {
+          "$ref": "#/$defs/walletCoreRecord"
+        },
+        "trustWalletAssets": {
+          "$ref": "#/$defs/trustWalletAssetsRecord"
+        },
+        "matchStatus": {
+          "enum": [
+            "MATCHED",
+            "POSSIBLE_MATCH",
+            "UNRESOLVED"
+          ]
+        },
+        "confidence": {
+          "enum": [
+            "VERY_HIGH",
+            "HIGH",
+            "MEDIUM",
+            "LOW"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "discrepancies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "decisionRationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

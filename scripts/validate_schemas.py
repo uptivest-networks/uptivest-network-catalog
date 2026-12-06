@@ -17,6 +17,7 @@ SCHEMA_FILES = [
     "source-reference.schema.json",
     "chainlist-network.schema.json",
     "trustwallet-assets-info.schema.json",
+    "source-reconciliation.schema.json",
 ]
 
 
@@ -293,7 +294,231 @@ def validate_trustwallet_assets_data(schemas, registry):
     )
 
     return errors
+def validate_reconciliation_data(schemas, registry):
+    import hashlib
 
+    errors = []
+
+    reconciliation_path = (
+        ROOT_DIR
+        / "reconciliation"
+        / "trust-wallet-assets-wallet-core.json"
+    )
+
+    wallet_core_path = (
+        ROOT_DIR
+        / "sources"
+        / "trust-wallet"
+        / "wallet-core"
+        / "registry.json"
+    )
+
+    assets_root = (
+        ROOT_DIR
+        / "sources"
+        / "trust-wallet"
+        / "assets"
+        / "blockchains"
+    )
+
+    if not reconciliation_path.exists():
+        return ["Missing reconciliation file."]
+
+    schema = schemas.get(
+        "source-reconciliation.schema.json"
+    )
+
+    if schema is None:
+        return ["Missing source-reconciliation.schema.json"]
+
+    try:
+        data = load_json(reconciliation_path)
+        wallet_records = load_json(wallet_core_path)
+
+    except Exception as error:
+        return [f"Cannot load reconciliation sources: {error}"]
+
+    validator = Draft202012Validator(
+        schema,
+        registry=registry
+    )
+
+    for error in validator.iter_errors(data):
+        location = ".".join(
+            str(part) for part in error.absolute_path
+        ) or "<root>"
+
+        errors.append(
+            f"Reconciliation schema error at "
+            f"{location}: {error.message}"
+        )
+
+    if errors:
+        return errors
+
+    def normalized_sha256(path):
+        content = path.read_bytes().replace(
+            b"\r\n",
+            b"\n"
+        )
+
+        return hashlib.sha256(content).hexdigest()
+
+    wallet_source = data["sources"]["walletCore"]
+
+    if wallet_source["rawDataReference"] != (
+        "sources/trust-wallet/wallet-core/registry.json"
+    ):
+        errors.append(
+            "Unexpected Wallet Core source reference."
+        )
+    else:
+        actual_hash = normalized_sha256(wallet_core_path)
+
+        if actual_hash != wallet_source["sha256"]:
+            errors.append(
+                "Wallet Core registry SHA-256 mismatch."
+            )
+
+    wallet_records_by_id = {
+        str(record.get("id")): record
+        for record in wallet_records
+    }
+
+    checked_assets = set()
+
+    for index, match in enumerate(data["matches"], start=1):
+
+        wallet = match["walletCore"]
+        assets = match["trustWalletAssets"]
+
+        wallet_id = str(wallet["id"])
+
+        source_wallet = wallet_records_by_id.get(wallet_id)
+
+        if source_wallet is None:
+            errors.append(
+                f"Match {index}: Wallet Core record "
+                f"not found: {wallet_id}"
+            )
+            continue
+
+        wallet_fields = (
+            "id",
+            "name",
+            "blockchain",
+            "symbol",
+            "coinId",
+        )
+
+        for field in wallet_fields:
+            if source_wallet.get(field) != wallet.get(field):
+                errors.append(
+                    f"Match {index}: Wallet Core field "
+                    f"mismatch: {field}"
+                )
+
+        if wallet["rawDataRecordKey"] != f"id={wallet_id}":
+            errors.append(
+                f"Match {index}: Invalid Wallet Core record key."
+            )
+
+        if wallet["rawDataSha256"] != wallet_source["sha256"]:
+            errors.append(
+                f"Match {index}: Wallet Core record hash "
+                f"does not match source hash."
+            )
+
+        directory = assets["directory"]
+
+        if directory in checked_assets:
+            errors.append(
+                f"Match {index}: Duplicate Assets directory: "
+                f"{directory}"
+            )
+            continue
+
+        checked_assets.add(directory)
+
+        expected_reference = (
+            "sources/trust-wallet/assets/blockchains/"
+            f"{directory}/info/info.json"
+        )
+
+        if assets["rawDataReference"] != expected_reference:
+            errors.append(
+                f"Match {index}: Invalid Assets source reference."
+            )
+            continue
+
+        assets_path = (
+            assets_root
+            / directory
+            / "info"
+            / "info.json"
+        )
+
+        if not assets_path.exists():
+            errors.append(
+                f"Match {index}: Assets file not found: "
+                f"{assets_path}"
+            )
+            continue
+
+        try:
+            source_assets = load_json(assets_path)
+
+        except Exception as error:
+            errors.append(
+                f"Match {index}: Cannot read Assets file: {error}"
+            )
+            continue
+
+        assets_fields = (
+            "name",
+            "symbol",
+            "website",
+            "explorer",
+        )
+
+        for field in assets_fields:
+            if source_assets.get(field) != assets.get(field):
+                errors.append(
+                    f"Match {index}: Trust Wallet Assets "
+                    f"field mismatch: {field}"
+                )
+
+        if assets["rawDataRecordKey"] != (
+            f"directory={directory}"
+        ):
+            errors.append(
+                f"Match {index}: Invalid Assets record key."
+            )
+
+        actual_assets_hash = normalized_sha256(assets_path)
+
+        if actual_assets_hash != assets["rawDataSha256"]:
+            errors.append(
+                f"Match {index}: Assets SHA-256 mismatch "
+                f"for {directory}."
+            )
+
+    if not errors:
+        print(
+            f"[OK] Reconciliation schema validated: "
+            f"{len(data['matches'])} matches"
+        )
+
+        print(
+            "[OK] Wallet Core source hash and records verified."
+        )
+
+        print(
+            "[OK] Trust Wallet Assets records and hashes verified: "
+            f"{len(checked_assets)} files"
+        )
+
+    return errors
 
 def validate_references(schemas, registry):
     errors = []
@@ -365,6 +590,12 @@ def main():
 
         errors.extend(
             validate_trustwallet_assets_data(
+                schemas,
+                registry
+            )
+        )
+        errors.extend(
+            validate_reconciliation_data(
                 schemas,
                 registry
             )
