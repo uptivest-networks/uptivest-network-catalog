@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "reconciliationId": "trust-wallet-assets-wallet-core",
-  "verifiedAt": "2026-12-06T14:18:56.693220+00:00",
+  "verifiedAt": "2026-12-07T18:49:22.520316+03:30",
   "sources": {
     "walletCore": {
       "source": "Trust Wallet Wallet Core",
@@ -189,6 +189,375 @@
         "The explorer URL differs only by a trailing slash."
       ],
       "decisionRationale": "The matching name, symbol, website and explorer strongly support the same network identity. The source-specific directory and URL representations are preserved."
+    },
+    {
+      "walletCore": {
+        "id": "smartchain",
+        "name": "Smart Chain",
+        "blockchain": "Ethereum",
+        "symbol": "BNB",
+        "coinId": 20000714,
+        "rawDataReference": "sources/trust-wallet/wallet-core/registry.json",
+        "rawDataRecordKey": "id=smartchain",
+        "rawDataSha256": "9b6d3202e009dc5634531b84b4590d3d3fe6d08f1205f93f8eaae98444017240"
+      },
+      "trustWalletAssets": {
+        "directory": "smartchain",
+        "name": "BNB Smart Chain",
+        "symbol": "BNB",
+        "website": "https://www.bnbchain.world/en/smartChain",
+        "explorer": "https://bscscan.com/",
+        "rawDataReference": "sources/trust-wallet/assets/blockchains/smartchain/info/info.json",
+        "rawDataRecordKey": "directory=smartchain",
+        "rawDataSha256": "9888dd19b8ace07b4a705771770ab5140129ba43ec4ce6e95932dd63af204278"
+      },
+      "matchStatus": "MATCHED",
+      "confidence": "VERY_HIGH",
+      "evidence": [
+        "Both records identify BNB Smart Chain.",
+        "Wallet Core specifies Chain ID 56; the Trust Wallet Assets info record does not expose a chain_id field.",
+        "Both records reference BscScan as the block explorer.",
+        "Both records use BNB as the native currency with 18 decimals.",
+        "Both records reference the Binance Smart Chain project repository."
+      ],
+      "discrepancies": [
+        "Wallet Core also contains a separate deprecated record with id bsc, the same Chain ID and explorer, but a different derivation path and a testnet RPC endpoint. That legacy record is not added as a second Assets match."
+      ],
+      "decisionRationale": "The matching network name, Chain ID, explorer, native currency and project references strongly establish that these records describe the same BNB Smart Chain network. The deprecated Wallet Core bsc record is retained independently in the raw registry and documented as a legacy source record, not as a separate network."
+    }
+  ],
+  "unmatchedSourceRecords": [
+    {
+      "walletCore": {
+        "id": "monacoin",
+        "name": "Monacoin",
+        "blockchain": "Bitcoin",
+        "symbol": "MONA",
+        "coinId": 22,
+        "rawDataReference": "sources/trust-wallet/wallet-core/registry.json",
+        "rawDataRecordKey": "id=monacoin",
+        "rawDataSha256": "9b6d3202e009dc5634531b84b4590d3d3fe6d08f1205f93f8eaae98444017240"
+      },
+      "counterpartSource": "Trust Wallet Assets",
+      "status": "NO_COUNTERPART_FOUND",
+      "searchScope": {
+        "branch": "master",
+        "rawDataReference": "sources/trust-wallet/assets/blockchains/",
+        "recordPattern": "*/info/info.json",
+        "recordsChecked": 189,
+        "downloadReportReference": "trustwallet-assets-download-report.json"
+      },
+      "searchCriteria": [
+        "Exact Wallet Core ID: monacoin",
+        "Network name: Monacoin",
+        "Native symbol: MONA",
+        "Monacoin website and explorer references"
+      ],
+      "evidence": [
+        "All downloaded Trust Wallet Assets info.json records were checked.",
+        "A substring search surfaced Monad, but its name and symbol (MON) do not match Monacoin and MONA."
+      ],
+      "decisionRationale": "No Trust Wallet Assets record identifying the Monacoin network was found. The Monad result is a false positive and is not a counterpart."
+    },
+    {
+      "walletCore": {
+        "id": "zeneon",
+        "name": "Zen EON",
+        "blockchain": "Ethereum",
+        "symbol": "ZEN",
+        "coinId": 7332,
+        "rawDataReference": "sources/trust-wallet/wallet-core/registry.json",
+        "rawDataRecordKey": "id=zeneon",
+        "rawDataSha256": "9b6d3202e009dc5634531b84b4590d3d3fe6d08f1205f93f8eaae98444017240"
+      },
+      "counterpartSource": "Trust Wallet Assets",
+      "status": "NO_COUNTERPART_FOUND",
+      "searchScope": {
+        "branch": "master",
+        "rawDataReference": "sources/trust-wallet/assets/blockchains/",
+        "recordPattern": "*/info/info.json",
+        "recordsChecked": 189,
+        "downloadReportReference": "trustwallet-assets-download-report.json"
+      },
+      "searchCriteria": [
+        "Exact Wallet Core ID: zeneon",
+        "Network name: Zen EON",
+        "Chain ID: 7332",
+        "Horizen EON website and explorer references"
+      ],
+      "evidence": [
+        "All downloaded Trust Wallet Assets info.json records were checked.",
+        "The Assets zen record identifies Horizen, not Zen EON.",
+        "No Assets record containing the EON network identity or Chain ID 7332 was found."
+      ],
+      "decisionRationale": "The Horizen zen record is a different network identity. No counterpart for Zen EON was found in the reviewed Assets records."
+    },
+    {
+      "walletCore": {
+        "id": "wax",
+        "name": "WAX",
+        "blockchain": "EOS",
+        "symbol": "WAXP",
+        "coinId": 14001,
+        "rawDataReference": "sources/trust-wallet/wallet-core/registry.json",
+        "rawDataRecordKey": "id=wax",
+        "rawDataSha256": "9b6d3202e009dc5634531b84b4590d3d3fe6d08f1205f93f8eaae98444017240"
+      },
+      "counterpartSource": "Trust Wallet Assets",
+      "status": "NO_COUNTERPART_FOUND",
+      "searchScope": {
+        "branch": "master",
+        "rawDataReference": "sources/trust-wallet/assets/blockchains/",
+        "recordPattern": "*/info/info.json",
+        "recordsChecked": 189,
+        "downloadReportReference": "trustwallet-assets-download-report.json"
+      },
+      "searchCriteria": [
+        "Exact Wallet Core ID: wax",
+        "Network name: WAX",
+        "Native symbol: WAXP",
+        "WAX website, explorer and project references"
+      ],
+      "evidence": [
+        "All downloaded Trust Wallet Assets info.json records were checked.",
+        "No WAX or WAXP counterpart record was found.",
+        "The shared EOS source taxonomy is insufficient evidence of network identity."
+      ],
+      "decisionRationale": "No Trust Wallet Assets record identifying the WAX network was found. EOS family membership alone does not establish a match."
+    },
+    {
+      "walletCore": {
+        "id": "tfuelevm",
+        "name": "Theta Fuel",
+        "blockchain": "Ethereum",
+        "symbol": "TFUEL",
+        "coinId": 361,
+        "rawDataReference": "sources/trust-wallet/wallet-core/registry.json",
+        "rawDataRecordKey": "id=tfuelevm",
+        "rawDataSha256": "9b6d3202e009dc5634531b84b4590d3d3fe6d08f1205f93f8eaae98444017240"
+      },
+      "counterpartSource": "Trust Wallet Assets",
+      "status": "NO_COUNTERPART_FOUND",
+      "searchScope": {
+        "branch": "master",
+        "rawDataReference": "sources/trust-wallet/assets/blockchains/",
+        "recordPattern": "*/info/info.json",
+        "recordsChecked": 189,
+        "downloadReportReference": "trustwallet-assets-download-report.json"
+      },
+      "searchCriteria": [
+        "Exact Wallet Core ID: tfuelevm",
+        "Network name: Theta Fuel",
+        "Native symbol: TFUEL",
+        "Chain ID: 361",
+        "Theta project and explorer references"
+      ],
+      "evidence": [
+        "All downloaded Trust Wallet Assets info.json records were checked.",
+        "The theta Assets record identifies THETA with symbol THETA.",
+        "Shared Theta project and explorer references do not independently establish that the THETA Assets record represents the Wallet Core tfuelevm record."
+      ],
+      "decisionRationale": "The available theta Assets record does not establish a counterpart for the Wallet Core tfuelevm record. It is therefore not registered as a match."
+    },
+    {
+      "walletCore": {
+        "id": "tbinance",
+        "name": "TBinance",
+        "blockchain": "Binance",
+        "symbol": "BNB",
+        "coinId": 30000714,
+        "rawDataReference": "sources/trust-wallet/wallet-core/registry.json",
+        "rawDataRecordKey": "id=tbinance",
+        "rawDataSha256": "9b6d3202e009dc5634531b84b4590d3d3fe6d08f1205f93f8eaae98444017240"
+      },
+      "counterpartSource": "Trust Wallet Assets",
+      "status": "NO_COUNTERPART_FOUND",
+      "searchScope": {
+        "branch": "master",
+        "rawDataReference": "sources/trust-wallet/assets/blockchains/",
+        "recordPattern": "*/info/info.json",
+        "recordsChecked": 189,
+        "downloadReportReference": "trustwallet-assets-download-report.json"
+      },
+      "searchCriteria": [
+        "Exact Wallet Core ID: tbinance",
+        "Network name: TBinance",
+        "HRP: tbnb",
+        "Binance Beacon Chain Testnet explorer and RPC references"
+      ],
+      "evidence": [
+        "All downloaded Trust Wallet Assets info.json records were checked.",
+        "The bnbt Assets record identifies Binance Smart Chain Testnet.",
+        "The Wallet Core tbinance record identifies Binance Beacon Chain Testnet.",
+        "These records refer to different networks and must not be merged."
+      ],
+      "decisionRationale": "The bnbt record is not a counterpart because it identifies BNB Smart Chain Testnet rather than Binance Beacon Chain Testnet. No matching counterpart was found."
+    },
+    {
+      "walletCore": {
+        "id": "arbitrumnova",
+        "name": "Arbitrum Nova",
+        "blockchain": "Ethereum",
+        "symbol": "ETH",
+        "coinId": 10042170,
+        "rawDataReference": "sources/trust-wallet/wallet-core/registry.json",
+        "rawDataRecordKey": "id=arbitrumnova",
+        "rawDataSha256": "9b6d3202e009dc5634531b84b4590d3d3fe6d08f1205f93f8eaae98444017240"
+      },
+      "counterpartSource": "Trust Wallet Assets",
+      "status": "NO_COUNTERPART_FOUND",
+      "searchScope": {
+        "branch": "master",
+        "rawDataReference": "sources/trust-wallet/assets/blockchains/",
+        "recordPattern": "*/info/info.json",
+        "recordsChecked": 189,
+        "downloadReportReference": "trustwallet-assets-download-report.json"
+      },
+      "searchCriteria": [
+        "Exact Wallet Core ID: arbitrumnova",
+        "Network name: Arbitrum Nova",
+        "Chain ID: 42170",
+        "Nova explorer and RPC references"
+      ],
+      "evidence": [
+        "All downloaded Trust Wallet Assets info.json records were checked.",
+        "The arbitrum Assets directory identifies Arbitrum One, not Arbitrum Nova.",
+        "No Assets record identifying Chain ID 42170 or the Nova network was found."
+      ],
+      "decisionRationale": "Arbitrum One is not Arbitrum Nova. No Trust Wallet Assets counterpart for Arbitrum Nova was found."
+    },
+    {
+      "walletCore": {
+        "id": "dydx",
+        "name": "Dydx",
+        "blockchain": "Cosmos",
+        "symbol": "DYDX",
+        "coinId": 22000118,
+        "rawDataReference": "sources/trust-wallet/wallet-core/registry.json",
+        "rawDataRecordKey": "id=dydx",
+        "rawDataSha256": "9b6d3202e009dc5634531b84b4590d3d3fe6d08f1205f93f8eaae98444017240"
+      },
+      "counterpartSource": "Trust Wallet Assets",
+      "status": "NO_COUNTERPART_FOUND",
+      "searchScope": {
+        "branch": "master",
+        "rawDataReference": "sources/trust-wallet/assets/blockchains/",
+        "recordPattern": "*/info/info.json",
+        "recordsChecked": 189,
+        "downloadReportReference": "trustwallet-assets-download-report.json"
+      },
+      "searchCriteria": [
+        "Exact Wallet Core ID: dydx",
+        "Network name: dYdX",
+        "Chain ID: dydx-mainnet-1",
+        "Website: dydx.exchange",
+        "Exact dYdX network and project references"
+      ],
+      "evidence": [
+        "All downloaded Trust Wallet Assets info.json records were checked.",
+        "Exact searches for dydx, dydx-mainnet-1 and dydx.exchange returned no counterpart.",
+        "Generic Mintscan results for other Cosmos networks were not considered matches."
+      ],
+      "decisionRationale": "No Trust Wallet Assets record identifying the dYdX network was found in the reviewed dataset."
+    },
+    {
+      "walletCore": {
+        "id": "lightlink",
+        "name": "Lightlink",
+        "blockchain": "Ethereum",
+        "symbol": "ETH",
+        "coinId": 1890,
+        "rawDataReference": "sources/trust-wallet/wallet-core/registry.json",
+        "rawDataRecordKey": "id=lightlink",
+        "rawDataSha256": "9b6d3202e009dc5634531b84b4590d3d3fe6d08f1205f93f8eaae98444017240"
+      },
+      "counterpartSource": "Trust Wallet Assets",
+      "status": "NO_COUNTERPART_FOUND",
+      "searchScope": {
+        "branch": "master",
+        "rawDataReference": "sources/trust-wallet/assets/blockchains/",
+        "recordPattern": "*/info/info.json",
+        "recordsChecked": 189,
+        "downloadReportReference": "trustwallet-assets-download-report.json"
+      },
+      "searchCriteria": [
+        "Exact Wallet Core ID: lightlink",
+        "Network name: Lightlink Phoenix",
+        "Chain ID: 1890",
+        "Lightlink website and Phoenix explorer references"
+      ],
+      "evidence": [
+        "All downloaded Trust Wallet Assets info.json records were checked.",
+        "No Lightlink, Phoenix explorer or Lightlink website counterpart record was found."
+      ],
+      "decisionRationale": "No Trust Wallet Assets record identifying the Lightlink Phoenix network was found in the reviewed dataset."
+    },
+    {
+      "walletCore": {
+        "id": "zklinknova",
+        "name": "ZkLinkNova",
+        "blockchain": "Ethereum",
+        "symbol": "ETH",
+        "coinId": 810180,
+        "rawDataReference": "sources/trust-wallet/wallet-core/registry.json",
+        "rawDataRecordKey": "id=zklinknova",
+        "rawDataSha256": "9b6d3202e009dc5634531b84b4590d3d3fe6d08f1205f93f8eaae98444017240"
+      },
+      "counterpartSource": "Trust Wallet Assets",
+      "status": "NO_COUNTERPART_FOUND",
+      "searchScope": {
+        "branch": "master",
+        "rawDataReference": "sources/trust-wallet/assets/blockchains/",
+        "recordPattern": "*/info/info.json",
+        "recordsChecked": 189,
+        "downloadReportReference": "trustwallet-assets-download-report.json"
+      },
+      "searchCriteria": [
+        "Exact Wallet Core ID: zklinknova",
+        "Network name: zkLink Nova Mainnet",
+        "Chain ID: 810180",
+        "Explorer: explorer.zklink.io",
+        "Website: zklink.io"
+      ],
+      "evidence": [
+        "All downloaded Trust Wallet Assets info.json records were checked.",
+        "The zklink Assets record has type coin and symbol ZKL.",
+        "The Wallet Core record identifies zkLink Nova Mainnet with native symbol ETH and Chain ID 810180.",
+        "The shared project and explorer references do not establish that the Assets coin record is the network counterpart."
+      ],
+      "decisionRationale": "The zklink Assets record describes a coin entry and does not establish the zkLink Nova network identity. No network counterpart was found."
+    },
+    {
+      "walletCore": {
+        "id": "polymesh",
+        "name": "Polymesh",
+        "blockchain": "Polymesh",
+        "symbol": "POLYX",
+        "coinId": 595,
+        "rawDataReference": "sources/trust-wallet/wallet-core/registry.json",
+        "rawDataRecordKey": "id=polymesh",
+        "rawDataSha256": "9b6d3202e009dc5634531b84b4590d3d3fe6d08f1205f93f8eaae98444017240"
+      },
+      "counterpartSource": "Trust Wallet Assets",
+      "status": "NO_COUNTERPART_FOUND",
+      "searchScope": {
+        "branch": "master",
+        "rawDataReference": "sources/trust-wallet/assets/blockchains/",
+        "recordPattern": "*/info/info.json",
+        "recordsChecked": 189,
+        "downloadReportReference": "trustwallet-assets-download-report.json"
+      },
+      "searchCriteria": [
+        "Exact Wallet Core ID: polymesh",
+        "Network name: Polymesh",
+        "Native symbol: POLYX",
+        "Polymesh website, Subscan explorer and RPC references"
+      ],
+      "evidence": [
+        "All downloaded Trust Wallet Assets info.json records were checked.",
+        "No Polymesh or POLYX counterpart record was found."
+      ],
+      "decisionRationale": "No Trust Wallet Assets record identifying the Polymesh network was found in the reviewed dataset."
     }
   ]
 }

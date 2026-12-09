@@ -45,6 +45,12 @@
       "items": {
         "$ref": "#/$defs/match"
       }
+    },
+    "unmatchedSourceRecords": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/unmatchedSourceRecord"
+      }
     }
   },
   "$defs": {
@@ -259,6 +265,79 @@
           "type": "array",
           "items": {
             "type": "string"
+          }
+        },
+        "decisionRationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "unmatchedSourceRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "walletCore",
+        "counterpartSource",
+        "status",
+        "searchScope",
+        "searchCriteria",
+        "evidence",
+        "decisionRationale"
+      ],
+      "properties": {
+        "walletCore": {
+          "$ref": "#/$defs/walletCoreRecord"
+        },
+        "counterpartSource": {
+          "const": "Trust Wallet Assets"
+        },
+        "status": {
+          "const": "NO_COUNTERPART_FOUND"
+        },
+        "searchScope": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "branch",
+            "rawDataReference",
+            "recordPattern",
+            "recordsChecked",
+            "downloadReportReference"
+          ],
+          "properties": {
+            "branch": {
+              "const": "master"
+            },
+            "rawDataReference": {
+              "const": "sources/trust-wallet/assets/blockchains/"
+            },
+            "recordPattern": {
+              "const": "*/info/info.json"
+            },
+            "recordsChecked": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "downloadReportReference": {
+              "const": "trustwallet-assets-download-report.json"
+            }
+          }
+        },
+        "searchCriteria": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
           }
         },
         "decisionRationale": {

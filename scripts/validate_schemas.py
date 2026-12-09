@@ -503,6 +503,109 @@ def validate_reconciliation_data(schemas, registry):
                 f"for {directory}."
             )
 
+    # --------------------------------------------------
+    # Validate unmatched Wallet Core records
+    # --------------------------------------------------
+
+    unmatched_records = data.get(
+        "unmatchedSourceRecords",
+        []
+    )
+
+    unmatched_wallet_ids = set()
+    matched_wallet_ids = {
+        str(match["walletCore"]["id"])
+        for match in data["matches"]
+    }
+
+    actual_assets_count = len(
+        list(assets_root.glob("*/info/info.json"))
+    )
+
+    for index, unmatched in enumerate(
+        unmatched_records,
+        start=1
+    ):
+        wallet = unmatched["walletCore"]
+        wallet_id = str(wallet["id"])
+
+        if wallet_id in matched_wallet_ids:
+            errors.append(
+                f"Unmatched record {index}: Wallet Core ID "
+                f"already exists in matches: {wallet_id}"
+            )
+
+        if wallet_id in unmatched_wallet_ids:
+            errors.append(
+                f"Unmatched record {index}: Duplicate "
+                f"Wallet Core ID: {wallet_id}"
+            )
+
+        unmatched_wallet_ids.add(wallet_id)
+
+        source_wallet = wallet_records_by_id.get(wallet_id)
+
+        if source_wallet is None:
+            errors.append(
+                f"Unmatched record {index}: Wallet Core "
+                f"record not found: {wallet_id}"
+            )
+            continue
+
+        for field in (
+            "id",
+            "name",
+            "blockchain",
+            "symbol",
+            "coinId",
+        ):
+            if source_wallet.get(field) != wallet.get(field):
+                errors.append(
+                    f"Unmatched record {index}: Wallet Core "
+                    f"field mismatch: {field}"
+                )
+
+        if wallet["rawDataReference"] != (
+            "sources/trust-wallet/wallet-core/registry.json"
+        ):
+            errors.append(
+                f"Unmatched record {index}: Invalid "
+                f"Wallet Core source reference."
+            )
+
+        if wallet["rawDataRecordKey"] != f"id={wallet_id}":
+            errors.append(
+                f"Unmatched record {index}: Invalid "
+                f"Wallet Core record key."
+            )
+
+        if wallet["rawDataSha256"] != wallet_source["sha256"]:
+            errors.append(
+                f"Unmatched record {index}: Wallet Core "
+                f"record hash does not match source hash."
+            )
+
+        search_scope = unmatched["searchScope"]
+
+        if search_scope["recordsChecked"] != actual_assets_count:
+            errors.append(
+                f"Unmatched record {index}: Search scope "
+                f"record count mismatch. Expected "
+                f"{actual_assets_count}, found "
+                f"{search_scope['recordsChecked']}."
+            )
+
+    if not errors:
+        print(
+            "[OK] Unmatched Wallet Core records verified: "
+            f"{len(unmatched_records)} records"
+        )
+
+        print(
+            "[OK] Trust Wallet Assets search scope verified: "
+            f"{actual_assets_count} files"
+        )
+
     if not errors:
         print(
             f"[OK] Reconciliation schema validated: "
